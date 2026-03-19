@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ArvyaX — Emotional Guidance System</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:        #0d1117;
+    --surface:   #151c25;
+    --card:      #1a2332;
+    --border:    #243044;
+    --accent:    #4ade80;
+    --accent2:   #34d399;
+    --gold:      #fbbf24;
+    --muted:     #64748b;
+    --text:      #e2e8f0;
+    --text-dim:  #94a3b8;
+    --calm:      #60a5fa;
+    --focused:   #a78bfa;
+    --restless:  #fb923c;
+    --overwhelmed:#f87171;
+    --mixed:     #fbbf24;
+    --neutral:   #94a3b8;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* ── BACKGROUND ── */
+  .bg-canvas {
+    position: fixed; inset: 0; z-index: 0; pointer-events: none;
+    background:
+      radial-gradient(ellipse 60% 50% at 10% 20%, rgba(74,222,128,0.04) 0%, transparent 70%),
+      radial-gradient(ellipse 50% 40% at 90% 80%, rgba(52,211,153,0.03) 0%, transparent 70%),
+      radial-gradient(ellipse 40% 60% at 50% 50%, rgba(96,165,250,0.02) 0%, transparent 70%);
+  }
+  .grid-lines {
+    position: fixed; inset: 0; z-index: 0; pointer-events: none;
+    background-image:
+      linear-gradient(rgba(36,48,68,0.3) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(36,48,68,0.3) 1px, transparent 1px);
+    background-size: 60px 60px;
+    mask-image: radial-gradient(ellipse at center, black 30%, transparent 80%);
+  }
+
+  /* ── LAYOUT ── */
+  .container {
+    position: relative; z-index: 1;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+
+  /* ── HEADER ── */
+  header {
+    text-align: center;
+    margin-bottom: 52px;
+    animation: fadeDown 0.8s ease both;
+  }
+  .logo-tag {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 11px; font-weight: 500; letter-spacing: 0.2em;
+    text-transform: uppercase; color: var(--accent);
+    background: rgba(74,222,128,0.08);
+    border: 1px solid rgba(74,222,128,0.2);
+    padding: 5px 14px; border-radius: 20px;
+    margin-bottom: 20px;
+  }
+  .logo-tag::before { content: '🌿'; }
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 400;
+    line-height: 1.15;
+    color: var(--text);
+    margin-bottom: 12px;
+  }
+  h1 em { font-style: italic; color: var(--accent); }
+  .subtitle {
+    font-size: 14px; color: var(--text-dim); font-weight: 300;
+    max-width: 440px; margin: 0 auto; line-height: 1.6;
+  }
+
+  /* ── FORM CARD ── */
+  .form-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 36px;
+    margin-bottom: 32px;
+    animation: fadeUp 0.8s 0.2s ease both;
+  }
+
+  .section-label {
+    font-size: 10px; font-weight: 500; letter-spacing: 0.18em;
+    text-transform: uppercase; color: var(--accent);
+    margin-bottom: 20px; display: flex; align-items: center; gap: 8px;
+  }
+  .section-label::after {
+    content: ''; flex: 1; height: 1px; background: var(--border);
+  }
+
+  .field { margin-bottom: 22px; }
+  label {
+    display: block; font-size: 12px; font-weight: 500;
+    color: var(--text-dim); margin-bottom: 8px; letter-spacing: 0.04em;
+  }
+
+  textarea, select, input[type=number] {
+    width: 100%;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    padding: 12px 16px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    outline: none;
+    appearance: none;
+  }
+  textarea { resize: vertical; min-height: 100px; line-height: 1.6; }
+  textarea:focus, select:focus, input[type=number]:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(74,222,128,0.1);
+  }
+  select option { background: var(--surface); }
+
+  /* ── SLIDER ── */
+  .slider-row { display: flex; align-items: center; gap: 14px; }
+  .slider-val {
+    min-width: 28px; text-align: center;
+    font-size: 16px; font-weight: 600; color: var(--accent);
+  }
+  input[type=range] {
+    flex: 1; -webkit-appearance: none; appearance: none;
+    height: 4px; border-radius: 4px;
+    background: var(--border); outline: none; cursor: pointer;
+  }
+  input[type=range]::-webkit-slider-thumb {
+    -webkit-appearance: none; width: 18px; height: 18px;
+    border-radius: 50%; background: var(--accent);
+    box-shadow: 0 0 0 3px rgba(74,222,128,0.2);
+    transition: transform 0.15s;
+  }
+  input[type=range]:hover::-webkit-slider-thumb { transform: scale(1.2); }
+
+  /* ── GRID ── */
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media(max-width: 560px) { .grid-2 { grid-template-columns: 1fr; } }
+
+  /* ── BUTTON ── */
+  .btn-analyze {
+    width: 100%; padding: 16px;
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    border: none; border-radius: 12px;
+    color: #0d1117; font-family: 'DM Sans', sans-serif;
+    font-size: 15px; font-weight: 600; letter-spacing: 0.04em;
+    cursor: pointer; transition: transform 0.15s, box-shadow 0.2s;
+    margin-top: 8px;
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+  }
+  .btn-analyze:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(74,222,128,0.25); }
+  .btn-analyze:active { transform: translateY(0); }
+  .btn-analyze.loading { opacity: 0.7; pointer-events: none; }
+
+  /* ── RESULT CARD ── */
+  #result {
+    display: none;
+    animation: fadeUp 0.6s ease both;
+  }
+
+  .result-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 16px;
+  }
+
+  .result-header {
+    padding: 28px 32px 24px;
+    border-bottom: 1px solid var(--border);
+    display: flex; align-items: flex-start; justify-content: space-between; gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .state-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 6px 16px; border-radius: 30px;
+    font-size: 12px; font-weight: 600; letter-spacing: 0.08em;
+    text-transform: uppercase; margin-bottom: 10px;
+  }
+  .state-dot { width: 8px; height: 8px; border-radius: 50%; }
+
+  .state-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem; font-weight: 400; line-height: 1.2;
+  }
+
+  .confidence-bar-wrap { text-align: right; min-width: 120px; }
+  .conf-label { font-size: 11px; color: var(--text-dim); margin-bottom: 6px; letter-spacing: 0.08em; text-transform: uppercase; }
+  .conf-value { font-size: 2rem; font-weight: 600; color: var(--accent); line-height: 1; margin-bottom: 6px; }
+  .conf-track {
+    height: 4px; background: var(--border); border-radius: 4px; width: 120px;
+  }
+  .conf-fill {
+    height: 100%; border-radius: 4px;
+    background: linear-gradient(90deg, var(--accent2), var(--accent));
+    transition: width 1s ease;
+  }
+
+  .uncertain-tag {
+    display: inline-flex; align-items: center; gap: 5px;
+    font-size: 11px; color: var(--gold); background: rgba(251,191,36,0.1);
+    border: 1px solid rgba(251,191,36,0.25); padding: 3px 10px; border-radius: 20px;
+    margin-top: 6px;
+  }
+
+  /* ── METRICS ROW ── */
+  .metrics-row {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid var(--border);
+  }
+  @media(max-width:500px) { .metrics-row { grid-template-columns: 1fr 1fr; } }
+  .metric {
+    padding: 20px 24px;
+    border-right: 1px solid var(--border);
+  }
+  .metric:last-child { border-right: none; }
+  .metric-label { font-size: 10px; color: var(--text-dim); letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 6px; }
+  .metric-value { font-size: 1.1rem; font-weight: 600; color: var(--text); }
+  .metric-icon { font-size: 1.3rem; margin-bottom: 4px; }
+
+  /* ── INTENSITY DOTS ── */
+  .intensity-dots { display: flex; gap: 5px; margin-top: 6px; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--border); transition: background 0.3s; }
+  .dot.active { background: var(--accent); }
+
+  /* ── MESSAGE CARD ── */
+  .message-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 20px;
+    padding: 28px 32px;
+    margin-bottom: 16px;
+    position: relative;
+  }
+  .message-card::before {
+    content: '"';
+    font-family: 'Playfair Display', serif;
+    font-size: 5rem; line-height: 1;
+    color: rgba(74,222,128,0.12);
+    position: absolute; top: 10px; left: 18px;
+    pointer-events: none;
+  }
+  .message-tag {
+    font-size: 10px; font-weight: 500; letter-spacing: 0.18em;
+    text-transform: uppercase; color: var(--accent); margin-bottom: 14px;
+  }
+  .message-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem; line-height: 1.7;
+    color: var(--text); font-style: italic;
+    position: relative; z-index: 1;
+  }
+
+  /* ── ACTION CARD ── */
+  .action-card {
+    background: linear-gradient(135deg, rgba(74,222,128,0.06), rgba(52,211,153,0.03));
+    border: 1px solid rgba(74,222,128,0.15);
+    border-radius: 20px;
+    padding: 28px 32px;
+    display: flex; align-items: center; justify-content: space-between; gap: 20px;
+    flex-wrap: wrap;
+  }
+  .action-left {}
+  .action-tag { font-size: 10px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
+  .action-name {
+    font-size: 1.5rem; font-weight: 600; color: var(--text); text-transform: capitalize;
+    letter-spacing: 0.02em;
+  }
+  .action-name span { color: var(--accent); }
+  .when-pill {
+    background: rgba(74,222,128,0.1); border: 1px solid rgba(74,222,128,0.2);
+    padding: 10px 22px; border-radius: 30px;
+    font-size: 14px; font-weight: 500; color: var(--accent);
+    text-transform: capitalize; white-space: nowrap;
+  }
+  .when-pill small { display: block; font-size: 10px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 2px; }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+  .spinner {
+    width: 18px; height: 18px; border: 2px solid rgba(13,17,23,0.3);
+    border-top-color: #0d1117; border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    text-align: center; margin-top: 60px;
+    font-size: 12px; color: var(--muted);
+    animation: fadeUp 0.8s 0.6s ease both;
+  }
+  footer strong { color: var(--accent); font-weight: 500; }
+</style>
+</head>
+<body>
+
+<div class="bg-canvas"></div>
+<div class="grid-lines"></div>
+
+<div class="container">
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo-tag">ArvyaX · RevoltronX</div>
+    <h1>Emotional <em>Guidance</em><br>System</h1>
+    <p class="subtitle">Write a short reflection after your session. We'll understand your state and guide you forward.</p>
+  </header>
+
+  <!-- FORM -->
+  <div class="form-card">
+    <div class="section-label">Your Reflection</div>
+
+    <div class="field">
+      <label>Journal Entry</label>
+      <textarea id="journal_text" placeholder="e.g. The forest session calmed me down but I still feel a bit restless about tomorrow..."></textarea>
+    </div>
+
+    <div class="grid-2">
+      <div class="field">
+        <label>Ambience Type</label>
+        <select id="ambience_type">
+          <option value="forest">🌲 Forest</option>
+          <option value="ocean">🌊 Ocean</option>
+          <option value="rain">🌧 Rain</option>
+          <option value="mountain">⛰ Mountain</option>
+          <option value="cafe">☕ Café</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Time of Day</label>
+        <select id="time_of_day">
+          <option value="morning">🌅 Morning</option>
+          <option value="afternoon">☀️ Afternoon</option>
+          <option value="evening">🌆 Evening</option>
+          <option value="night">🌙 Night</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="section-label" style="margin-top:8px">Context Signals</div>
+
+    <div class="field">
+      <label>Energy Level</label>
+      <div class="slider-row">
+        <span>😴</span>
+        <input type="range" id="energy_level" min="1" max="5" value="3" oninput="updateSlider(this,'energy_val')">
+        <span>⚡</span>
+        <span class="slider-val" id="energy_val">3</span>
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Stress Level</label>
+      <div class="slider-row">
+        <span>🧘</span>
+        <input type="range" id="stress_level" min="1" max="5" value="3" oninput="updateSlider(this,'stress_val')">
+        <span>🔥</span>
+        <span class="slider-val" id="stress_val">3</span>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="field">
+        <label>Sleep Hours</label>
+        <input type="number" id="sleep_hours" value="7" min="0" max="12" step="0.5">
+      </div>
+      <div class="field">
+        <label>Previous Day Mood</label>
+        <select id="previous_day_mood">
+          <option value="calm">Calm</option>
+          <option value="focused">Focused</option>
+          <option value="mixed" selected>Mixed</option>
+          <option value="overwhelmed">Overwhelmed</option>
+          <option value="restless">Restless</option>
+          <option value="neutral">Neutral</option>
+        </select>
+      </div>
+    </div>
+
+    <button class="btn-analyze" onclick="analyze()">
+      <span id="btn-text">Analyze My State</span>
+      <span id="btn-icon">✦</span>
+    </button>
+  </div>
+
+  <!-- RESULT -->
+  <div id="result">
+
+    <!-- State + Confidence -->
+    <div class="result-card">
+      <div class="result-header">
+        <div>
+          <div class="state-badge" id="state-badge">
+            <span class="state-dot" id="state-dot"></span>
+            <span id="state-label">—</span>
+          </div>
+          <div class="state-title" id="state-title">—</div>
+          <div id="uncertain-wrap"></div>
+        </div>
+        <div class="confidence-bar-wrap">
+          <div class="conf-label">Confidence</div>
+          <div class="conf-value" id="conf-value">—</div>
+          <div class="conf-track"><div class="conf-fill" id="conf-fill" style="width:0%"></div></div>
+        </div>
+      </div>
+      <div class="metrics-row">
+        <div class="metric">
+          <div class="metric-icon">🎯</div>
+          <div class="metric-label">Intensity</div>
+          <div class="intensity-dots" id="intensity-dots">
+            <div class="dot" data-i="1"></div><div class="dot" data-i="2"></div>
+            <div class="dot" data-i="3"></div><div class="dot" data-i="4"></div>
+            <div class="dot" data-i="5"></div>
+          </div>
+          <div class="metric-value" id="intensity-val" style="margin-top:6px">—</div>
+        </div>
+        <div class="metric">
+          <div class="metric-icon">💡</div>
+          <div class="metric-label">What to Do</div>
+          <div class="metric-value" id="what-val">—</div>
+        </div>
+        <div class="metric">
+          <div class="metric-icon">⏱</div>
+          <div class="metric-label">When</div>
+          <div class="metric-value" id="when-val">—</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Message -->
+    <div class="message-card">
+      <div class="message-tag">💬 Supportive Guidance</div>
+      <div class="message-text" id="message-text">—</div>
+    </div>
+
+    <!-- Action CTA -->
+    <div class="action-card">
+      <div class="action-left">
+        <div class="action-tag">Recommended Action</div>
+        <div class="action-name" id="action-name">—</div>
+      </div>
+      <div class="when-pill">
+        <small>When</small>
+        <span id="when-pill-val">—</span>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>Built for <strong>ArvyaX · RevoltronX</strong> ML Internship Assignment &nbsp;·&nbsp; Runs fully on-device</p>
+  </footer>
+
+</div>
+
+<script>
+function updateSlider(el, valId) {
+  document.getElementById(valId).textContent = el.value;
+}
+
+// ── STATE COLORS ──
+const STATE_COLORS = {
+  calm:       '#60a5fa',
+  focused:    '#a78bfa',
+  restless:   '#fb923c',
+  overwhelmed:'#f87171',
+  mixed:      '#fbbf24',
+  neutral:    '#94a3b8',
+};
+
+const STATE_EMOJI = {
+  calm:'🌿', focused:'🎯', restless:'🌀', overwhelmed:'🌊', mixed:'⚡', neutral:'☁️'
+};
+
+// ── LEXICONS ──
+const CALM_W      = ['calm','peace','settle','relax','still','quiet','breathe','slow','gentle','ease','serene'];
+const RESTLESS_W  = ['racing','buzz','drift','distract','scatter','restless','uneasy','anxious','wander'];
+const FOCUSED_W   = ['focus','clear','sharp','organize','plan','direct','center','concentrate','productive'];
+const OVERWHELM_W = ['overwhelm','too much','chaotic','flood','pressure','heavy','burden','stuck','exhaust'];
+const MIXED_W     = ['mixed','contradict','both','sometimes','though','yet','but','however','idk','unclear'];
+const NEUTRAL_W   = ['okay','fine','alright','ok','usual','normal','standard','neutral','average'];
+const POSITIVE_W  = ['good','great','better','happy','wonderful','amazing','joy','love','excited','hopeful'];
+const NEGATIVE_W  = ['bad','worse','sad','unhappy','terrible','awful','dread','fear','hopeless','lost'];
+
+function scoreText(text, words) {
+  const t = text.toLowerCase();
+  return words.reduce((s,w) => s + (t.includes(w) ? 1 : 0), 0);
+}
+
+// ── PREDICT STATE (rule-based from signals) ──
+function predictState(text, stress, energy, prevMood, sleepHours) {
+  const t  = text.toLowerCase();
+  const cs = scoreText(t, CALM_W);
+  const rs = scoreText(t, RESTLESS_W);
+  const fs = scoreText(t, FOCUSED_W);
+  const os = scoreText(t, OVERWHELM_W);
+  const ms = scoreText(t, MIXED_W);
+  const ns = scoreText(t, NEUTRAL_W);
+  const pos = scoreText(t, POSITIVE_W);
+  const neg = scoreText(t, NEGATIVE_W);
+
+  // Build score map
+  let scores = {
+    calm:       cs * 2 + pos * 0.5 + (stress <= 2 ? 1.5 : 0) + (energy >= 3 ? 0.5 : 0),
+    restless:   rs * 2 + (stress >= 3 ? 1 : 0) + (energy >= 3 ? 0.5 : 0),
+    focused:    fs * 2 + (energy >= 4 ? 1 : 0) + (stress <= 2 ? 0.5 : 0),
+    overwhelmed:os * 2 + neg * 0.5 + (stress >= 4 ? 2 : 0) + (sleepHours < 5 ? 1 : 0),
+    mixed:      ms * 2 + (Math.abs(pos - neg) < 1 ? 1 : 0),
+    neutral:    ns * 1.5 + (stress >= 2 && stress <= 3 && energy >= 2 && energy <= 3 ? 1 : 0),
+  };
+
+  // Boost from previous mood
+  if (scores[prevMood] !== undefined) scores[prevMood] += 0.5;
+
+  // Short text fallback
+  const wordCount = t.trim().split(/\s+/).length;
+  if (wordCount <= 4) { scores.neutral += 1; }
+
+  const total = Object.values(scores).reduce((a,b) => a+b, 0) || 1;
+  const sorted = Object.entries(scores).sort((a,b) => b[1]-a[1]);
+  const top = sorted[0][0];
+  const conf = Math.min(0.97, sorted[0][1] / total + 0.15);
+  const top2gap = sorted[0][1] - sorted[1][1];
+  const uncertain = conf < 0.35 || top2gap < 0.8 || wordCount <= 4 ? 1 : 0;
+  return { state: top, confidence: conf, uncertain };
+}
+
+function predictIntensity(stress, energy, state) {
+  let base = Math.round((stress + (6 - energy)) / 2);
+  if (state === 'overwhelmed') base = Math.min(5, base + 1);
+  if (state === 'calm')        base = Math.max(1, base - 1);
+  return Math.max(1, Math.min(5, base));
+}
+
+function decisionEngine(state, intensity, stress, energy, tod) {
+  let what, when;
+  if (state === 'overwhelmed') {
+    what = intensity >= 4 ? 'box_breathing' : 'grounding';
+  } else if (state === 'restless') {
+    what = stress >= 4 ? 'box_breathing' : energy <= 2 ? 'rest' : 'movement';
+  } else if (state === 'calm') {
+    what = energy >= 4 ? 'deep_work' : ['morning','afternoon'].includes(tod) ? 'light_planning' : 'journaling';
+  } else if (state === 'focused') {
+    what = 'deep_work';
+  } else if (state === 'mixed') {
+    what = stress >= 3 ? 'journaling' : 'sound_therapy';
+  } else {
+    what = tod === 'morning' ? 'light_planning' : energy <= 2 ? 'rest' : 'yoga';
+  }
+  if (tod === 'night') {
+    when = ['calm','neutral'].includes(state) ? 'tonight' : 'tomorrow_morning';
+  } else if (state === 'overwhelmed' && intensity >= 4) {
+    when = 'now';
+  } else if (state === 'restless' && stress >= 4) {
+    when = 'now';
+  } else if (['focused','calm'].includes(state) && energy >= 3) {
+    when = 'now';
+  } else if (tod === 'morning') {
+    when = 'within 15 min';
+  } else if (tod === 'afternoon') {
+    when = 'later today';
+  } else {
+    when = 'tonight';
+  }
+  return { what, when };
+}
+
+function generateMessage(state, intensity, what, when, stress, energy, tod) {
+  const adverbs = ['slightly','somewhat','moderately','quite','very'];
+  const adv = adverbs[intensity - 1] || 'somewhat';
+
+  const openers = {
+    calm:       `You seem ${adv} calm right now — that's a good place to be.`,
+    focused:    `You're feeling ${adv} focused, which is great energy to work with.`,
+    restless:   `You seem ${adv} restless right now. That's okay — let's work with it.`,
+    overwhelmed:`It sounds like things feel ${adv} overwhelming. You're not alone in that.`,
+    mixed:      `Your energy feels ${adv} mixed right now — a little bit of everything.`,
+    neutral:    `You're in a fairly neutral space, which is a calm starting point.`,
+  };
+  const opener = openers[state] || `You're feeling ${adv} ${state} right now.`;
+
+  let bridge = '';
+  if (stress >= 4 && energy <= 2) bridge = "Your stress is high and energy is low — let's be gentle.";
+  else if (stress >= 4) bridge = "Your stress levels are elevated. A grounding moment will help.";
+  else if (energy <= 2) bridge = "Your energy is low right now — no need to push through.";
+  else if (energy >= 4 && state === 'focused') bridge = "You have great energy to channel into something meaningful.";
+  else if (tod === 'night') bridge = "Since it's late, let's wind things down gradually.";
+  else if (tod === 'morning') bridge = "Starting your morning with intention sets a great tone for the day.";
+  else bridge = "A small intentional step now can shift your whole momentum.";
+
+  const actions = {
+    box_breathing: "Try a short box-breathing exercise — 4 counts in, hold, out, hold.",
+    grounding:     "A quick grounding exercise will anchor you back to the present.",
+    journaling:    "Spend a few minutes journaling — let the thoughts flow without judgment.",
+    deep_work:     "This is a good window for deep, focused work. Dive in.",
+    light_planning:"A gentle planning session — just sketch your top 2–3 intentions.",
+    rest:          "Give yourself permission to rest. Restoration is productive too.",
+    movement:      "Some light movement — a short walk or stretch — will shift your energy.",
+    sound_therapy: "Try a sound therapy or ambient session to re-center your mind.",
+    yoga:          "A short yoga session will help release built-up tension.",
+    pause:         "Simply pause. Take three slow, deep breaths before anything else.",
+  };
+  const action = actions[what] || `Try ${what.replace(/_/g,' ')} for a few minutes.`;
+
+  const timings = {
+    'now':             "Do it now — even 5 minutes makes a difference.",
+    'within 15 min':   "Try to start within the next 15 minutes.",
+    'later today':     "Set aside time for this later today.",
+    'tonight':         "Save this for tonight as part of your wind-down.",
+    'tomorrow_morning':"Make this your first intentional act tomorrow morning.",
+  };
+  const timing = timings[when] || "Find a moment for this soon.";
+
+  return `${opener} ${bridge} ${action} ${timing}`;
+}
+
+async function analyze() {
+  const text = document.getElementById('journal_text').value.trim();
+  if (!text) { alert('Please write a journal reflection first.'); return; }
+
+  const payload = {
+    journal_text:      text,
+    ambience_type:     document.getElementById('ambience_type').value,
+    time_of_day:       document.getElementById('time_of_day').value,
+    energy_level:      parseInt(document.getElementById('energy_level').value),
+    stress_level:      parseInt(document.getElementById('stress_level').value),
+    sleep_hours:       parseFloat(document.getElementById('sleep_hours').value) || 7,
+    previous_day_mood: document.getElementById('previous_day_mood').value,
+    face_emotion_hint: 'none',
+    reflection_quality:'clear',
+    duration_min:      15,
+  };
+
+  // Loading state
+  document.getElementById('btn-text').textContent = 'Analyzing...';
+  document.getElementById('btn-icon').innerHTML = '<span class="spinner"></span>';
+  document.querySelector('.btn-analyze').classList.add('loading');
+
+  try {
+    const res  = await fetch('/predict', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    });
+    const data = await res.json();
+    renderResult(
+      data.predicted_state,
+      data.predicted_intensity,
+      data.confidence,
+      data.uncertain_flag,
+      data.what_to_do,
+      data.when_to_do,
+      data.supportive_message
+    );
+  } catch (err) {
+    alert('❌ Could not connect to Flask server.\nMake sure app.py is running on http://localhost:5000');
+    console.error(err);
+  }
+
+  document.getElementById('btn-text').textContent = 'Analyze My State';
+  document.getElementById('btn-icon').textContent = '✦';
+  document.querySelector('.btn-analyze').classList.remove('loading');
+}
+
+function renderResult(state, intensity, confidence, uncertain, what, when, message) {
+  const color = STATE_COLORS[state] || '#94a3b8';
+  const emoji = STATE_EMOJI[state] || '✦';
+
+  // Badge
+  const badge = document.getElementById('state-badge');
+  badge.style.background = color + '18';
+  badge.style.border = `1px solid ${color}40`;
+  badge.style.color = color;
+  document.getElementById('state-dot').style.background = color;
+  document.getElementById('state-label').textContent = state.toUpperCase();
+
+  // Title
+  document.getElementById('state-title').textContent = `${emoji} ${state.charAt(0).toUpperCase()+state.slice(1)}`;
+
+  // Uncertain
+  const uw = document.getElementById('uncertain-wrap');
+  uw.innerHTML = uncertain
+    ? `<div class="uncertain-tag">⚠️ Low confidence — interpret with care</div>`
+    : '';
+
+  // Confidence
+  const confPct = Math.round(confidence * 100);
+  document.getElementById('conf-value').textContent = confPct + '%';
+  setTimeout(() => {
+    document.getElementById('conf-fill').style.width = confPct + '%';
+  }, 100);
+
+  // Intensity dots
+  document.querySelectorAll('#intensity-dots .dot').forEach(d => {
+    d.classList.toggle('active', parseInt(d.dataset.i) <= intensity);
+  });
+  document.getElementById('intensity-val').textContent = ['','Minimal','Low','Moderate','High','Peak'][intensity];
+
+  // Metrics
+  document.getElementById('what-val').textContent = what.replace(/_/g,' ');
+  document.getElementById('when-val').textContent = when.replace(/_/g,' ');
+
+  // Message
+  document.getElementById('message-text').textContent = message;
+
+  // Action CTA
+  document.getElementById('action-name').innerHTML =
+    what.split('_').map((w,i) => i===0 ? `<span>${w}</span>` : w).join(' ');
+  document.getElementById('when-pill-val').textContent = when.replace(/_/g,' ');
+
+  // Show
+  const res = document.getElementById('result');
+  res.style.display = 'block';
+  res.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+</script>
+</body>
+</html>

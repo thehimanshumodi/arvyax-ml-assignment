@@ -1,0 +1,522 @@
+id,journal_text,true_state,predicted_state,confidence,word_count,stress_level,energy_level,time_of_day,ambience_type,sleep_hours,face_hint,reflection_quality,error_type
+517,during the session back to normal after. then it shifted mind was all over the place.,mixed,neutral,0.99,16,4,3,night,mountain,5.0,neutral_face,vague,high_conf_wrong
+579,During teh session not sure what changed. Later it changed felt heavy.,neutral,overwhelmed,0.981,12,4,1,afternoon,cafe,5.0,calm_face,clear,high_conf_wrong
+722,During the session mind was all over the place. After some time back to normal after.,calm,neutral,0.975,16,5,1,afternoon,forest,4.0,none,clear,high_conf_wrong
+506,By teh end still a bit off tbh.,mixed,restless,0.975,8,2,4,evening,ocean,6.0,tired_face,clear,high_conf_wrong
+772,Honestly felt heavy. After some time could focus for a while.,mixed,overwhelmed,0.968,11,4,5,morning,ocean,6.0,neutral_face,clear,high_conf_wrong
+782,kind of felt unable to settle. it took time to click. ...,restless,neutral,0.967,12,5,2,night,rain,6.0,tired_face,clear,high_conf_wrong
+519,for some reason okay session.,restless,calm,0.966,5,3,2,night,mountain,6.0,calm_face,conflicted,high_conf_wrong
+24,"I liked the ocean session, but my mood is still split between calm and tension. It's like two moods are sitting together. I can't tell if I need rest or momentum. idk.",mixed,overwhelmed,0.966,32,4,4,afternoon,ocean,7.0,tense_face,clear,high_conf_wrong
+811,tired but okay,focused,overwhelmed,0.963,3,3,4,evening,cafe,3.5,none,clear,high_conf_wrong
+729,At first that helped a little.,neutral,restless,0.962,6,2,1,morning,mountain,4.0,none,clear,high_conf_wrong
+773,started off surprisingly okay. i was more tired than i thought.,calm,overwhelmed,0.956,11,3,1,evening,rain,3.5,,vague,high_conf_wrong
+804,By the end felt heavy.,neutral,overwhelmed,0.948,5,1,2,afternoon,rain,7.0,tired_face,vague,high_conf_wrong
+515,At first felt heavy.,mixed,overwhelmed,0.945,4,3,3,evening,mountain,4.0,neutral_face,vague,high_conf_wrong
+617,for some reason kinda calm now.,focused,calm,0.942,6,5,4,evening,ocean,7.0,none,conflicted,high_conf_wrong
+492,For some reason okay session.,neutral,calm,0.941,5,5,2,night,rain,5.0,calm_face,clear,high_conf_wrong
+920,mixed honestly,restless,mixed,0.934,2,5,5,morning,ocean,3.5,none,conflicted,high_conf_wrong
+484,By the end it was fine. ...,neutral,restless,0.933,7,3,2,evening,rain,7.0,calm_face,conflicted,high_conf_wrong
+597,Honestly felt good for a moment.,mixed,focused,0.932,6,1,1,afternoon,cafe,7.0,neutral_face,conflicted,high_conf_wrong
+758,"By the end felt lighter, not fully though.",neutral,calm,0.931,8,4,2,morning,forest,5.0,tense_face,vague,high_conf_wrong
+644,back to normal after ...,neutral,calm,0.929,5,3,3,morning,rain,5.0,happy_face,vague,high_conf_wrong
+718,Honestly breathing slowed down.,focused,restless,0.927,4,2,1,afternoon,cafe,5.0,calm_face,vague,high_conf_wrong
+701,Honestly breathing slowed down.,focused,restless,0.925,4,2,2,afternoon,cafe,6.0,calm_face,conflicted,high_conf_wrong
+986,fine i guess,calm,focused,0.92,3,5,5,afternoon,rain,6.0,happy_face,vague,high_conf_wrong
+502,At first kept thinking about work. Then it shifted felt heavy.,restless,overwhelmed,0.908,11,5,2,morning,forest,7.0,none,clear,high_conf_wrong
+797,tired but okay,calm,overwhelmed,0.906,3,2,2,night,mountain,8.5,,conflicted,high_conf_wrong
+482,During teh session helped me plan my day. Later it changed still a bit off tbh.,focused,mixed,0.905,16,2,4,morning,cafe,6.0,happy_face,conflicted,high_conf_wrong
+969,bit restless,calm,restless,0.905,2,1,5,morning,ocean,5.0,neutral_face,conflicted,high_conf_wrong
+891,"after the session i felt a lot quieter inside, but i stayed with it anyway.",calm,overwhelmed,0.899,15,5,2,evening,mountain,8.5,happy_face,vague,high_conf_wrong
+810,not much change,focused,calm,0.896,3,1,5,afternoon,cafe,7.0,tired_face,vague,high_conf_wrong
+599,back to normal after ...,overwhelmed,restless,0.893,5,2,2,morning,cafe,8.0,calm_face,conflicted,high_conf_wrong
+806,got distracted again,overwhelmed,mixed,0.892,3,2,5,morning,rain,6.0,none,vague,high_conf_wrong
+838,By the end kinda calm now.,overwhelmed,restless,0.892,6,4,2,afternoon,cafe,5.0,tense_face,clear,high_conf_wrong
+509,by the end honestly not much change.,focused,restless,0.891,7,4,5,morning,cafe,4.0,neutral_face,conflicted,high_conf_wrong
+633,Honestly felt better after a bit.,restless,focused,0.89,6,3,5,afternoon,ocean,6.0,tired_face,vague,high_conf_wrong
+767,by the end kinda calm now.,restless,overwhelmed,0.887,6,4,3,afternoon,cafe,5.0,calm_face,vague,high_conf_wrong
+431,Honestly my mood shifted back and forth for a moment.,mixed,overwhelmed,0.886,10,2,1,night,mountain,4.0,none,clear,high_conf_wrong
+748,felt better,calm,overwhelmed,0.884,2,2,3,night,ocean,8.5,none,vague,high_conf_wrong
+1016,mixed honestly,restless,mixed,0.883,2,4,4,morning,ocean,6.0,tense_face,vague,high_conf_wrong
+654,Honestly honestly not much change.,focused,restless,0.883,5,1,4,evening,rain,4.0,tired_face,clear,high_conf_wrong
+771,At first kept thinking about work.,mixed,neutral,0.882,6,4,1,afternoon,mountain,7.0,happy_face,vague,high_conf_wrong
+614,"Honestly felt lighter, not fully though. ...",mixed,calm,0.879,7,2,5,night,cafe,6.0,none,clear,high_conf_wrong
+641,Honestly felt good for a moment.,focused,mixed,0.878,6,2,4,morning,cafe,4.0,none,conflicted,high_conf_wrong
+828,For some reason okay session.,overwhelmed,calm,0.875,5,2,3,afternoon,rain,6.0,none,conflicted,high_conf_wrong
+489,honestly okay session.,calm,mixed,0.873,3,1,5,evening,mountain,6.0,happy_face,clear,high_conf_wrong
+499,During the session felt good for a moment. Later it changed back to normal after.,overwhelmed,mixed,0.872,15,4,1,night,cafe,7.0,,clear,high_conf_wrong
+787,at first that helped a little.,calm,restless,0.872,6,4,3,night,forest,5.0,happy_face,clear,high_conf_wrong
+854,mixed honestly,neutral,mixed,0.866,2,4,4,morning,cafe,3.5,,vague,high_conf_wrong
+804,"woke up feeling less tense, but i was more tired than i thought.",calm,overwhelmed,0.863,13,1,5,morning,ocean,3.5,calm_face,conflicted,high_conf_wrong
+601,at first could focus for a while.,overwhelmed,restless,0.863,7,4,1,morning,ocean,5.0,happy_face,clear,high_conf_wrong
+672,At first still anxious a bit.,restless,neutral,0.863,6,2,5,evening,mountain,4.0,happy_face,conflicted,high_conf_wrong
+782,For some reason not sure what changed.,neutral,focused,0.858,7,2,4,morning,rain,5.0,none,vague,high_conf_wrong
+824,Honestly okay session.,mixed,calm,0.856,3,1,5,morning,rain,6.0,neutral_face,conflicted,high_conf_wrong
+570,mind was all over the place ...,calm,mixed,0.856,7,2,2,night,forest,5.0,neutral_face,clear,high_conf_wrong
+827,not sure what changed,overwhelmed,focused,0.855,4,2,2,evening,mountain,5.0,calm_face,conflicted,high_conf_wrong
+535,still anxious a bit ...,mixed,calm,0.854,5,1,2,morning,forest,6.0,happy_face,vague,high_conf_wrong
+1001,"lowkey felt locked in for a bit, but mountain visuals made it easier to pause.",focused,mixed,0.854,15,1,4,afternoon,cafe,3.5,,clear,high_conf_wrong
+606,it was fine,mixed,restless,0.853,3,3,5,night,cafe,5.0,happy_face,clear,high_conf_wrong
+750,mind racing,neutral,mixed,0.852,2,2,3,afternoon,ocean,6.0,neutral_face,clear,high_conf_wrong
+825,"At first some peace, some noise in head. After some time back to normal after.",neutral,mixed,0.85,15,3,2,afternoon,cafe,5.0,happy_face,vague,high_conf_wrong
+757,During teh session not sure what changed. Then it shifted it was fine.,focused,neutral,0.848,13,5,4,morning,forest,6.0,calm_face,conflicted,high_conf_wrong
+45,"The cafe sounds were nice, but I still feel unsettled and fidgety. I keep wanting to switch tasks.",restless,mixed,0.843,18,4,3,evening,cafe,5.0,happy_face,clear,high_conf_wrong
+850,more clear today,overwhelmed,calm,0.842,3,2,3,evening,ocean,3.5,calm_face,clear,high_conf_wrong
+1055,still off ...,overwhelmed,calm,0.841,3,4,2,afternoon,ocean,8.5,none,vague,high_conf_wrong
+808,after the session i felt unable to settle. i had to restart once.,restless,calm,0.84,13,5,3,evening,forest,6.0,calm_face,vague,high_conf_wrong
+1036,mind racing,focused,mixed,0.839,2,3,2,evening,forest,4.0,tired_face,conflicted,high_conf_wrong
+731,At first it was fine.,overwhelmed,mixed,0.838,5,3,3,morning,mountain,7.0,,vague,high_conf_wrong
+578,By the end felt better after a bit.,restless,calm,0.834,8,5,4,night,ocean,4.0,tired_face,clear,high_conf_wrong
+751,mind was all over the place,restless,mixed,0.832,6,5,3,afternoon,ocean,6.0,happy_face,vague,high_conf_wrong
+28,The cafe ambience helped me breathe slower and let go of some pressure.,calm,overwhelmed,0.832,13,1,4,early_morning,cafe,6.5,none,clear,high_conf_wrong
+768,For some reason felt better after a bit.,neutral,restless,0.832,8,2,2,morning,ocean,8.0,calm_face,clear,high_conf_wrong
+744,"some peace, some noise in head",focused,mixed,0.831,6,1,5,afternoon,mountain,8.0,happy_face,clear,high_conf_wrong
+881,i noticed i was a lot quieter inside. sleep probably affected it.,calm,neutral,0.831,12,2,2,evening,forest,7.0,calm_face,clear,high_conf_wrong
+760,fine i guess,focused,calm,0.83,3,5,1,morning,mountain,7.0,neutral_face,vague,high_conf_wrong
+810,not sure what changed,restless,overwhelmed,0.828,4,2,1,night,mountain,6.0,calm_face,clear,high_conf_wrong
+737,for some reason breathing slowed down.,calm,neutral,0.825,6,1,2,evening,ocean,7.0,calm_face,vague,high_conf_wrong
+686,not sure what changed,calm,overwhelmed,0.825,4,2,4,morning,rain,7.0,calm_face,conflicted,high_conf_wrong
+720,At first felt better after a bit.,mixed,restless,0.822,7,1,2,night,ocean,4.0,calm_face,vague,high_conf_wrong
+766,got distracted again,mixed,overwhelmed,0.821,3,1,5,night,ocean,4.0,calm_face,clear,high_conf_wrong
+607,back to normal after ...,restless,overwhelmed,0.82,5,2,2,afternoon,ocean,6.0,tense_face,clear,high_conf_wrong
+837,i guess kinda calm now.,neutral,focused,0.819,5,1,4,night,mountain,7.0,neutral_face,conflicted,high_conf_wrong
+249,"Honestly some moments felt peaceful, others not but it didn't last long.",mixed,neutral,0.819,12,3,1,evening,forest,6.0,neutral_face,vague,high_conf_wrong
+807,still off ...,calm,overwhelmed,0.819,3,3,2,evening,mountain,8.0,,clear,high_conf_wrong
+604,back to normal after ...,restless,overwhelmed,0.818,5,1,5,evening,cafe,4.0,tense_face,conflicted,high_conf_wrong
+1072,still heavy,overwhelmed,calm,0.812,2,1,3,afternoon,ocean,8.0,calm_face,conflicted,high_conf_wrong
+640,honestly could focus for a while.,neutral,overwhelmed,0.812,6,3,2,night,mountain,4.0,none,conflicted,high_conf_wrong
+735,it was fine,focused,restless,0.811,3,4,1,night,rain,7.0,neutral_face,clear,high_conf_wrong
+788,bit restless,restless,calm,0.808,2,2,2,evening,ocean,4.0,none,clear,high_conf_wrong
+646,honestly still a bit off tbh.,overwhelmed,focused,0.805,6,4,4,afternoon,cafe,8.0,tired_face,conflicted,high_conf_wrong
+1066,"woke up feeling steady but nothing major, but my breathing slowed for a moment.",neutral,calm,0.804,14,5,3,night,ocean,5.0,,vague,high_conf_wrong
+835,At first honestly not much change.,mixed,restless,0.803,6,4,2,night,mountain,5.0,calm_face,vague,high_conf_wrong
+721,during the session helped me plan my day. later it changed kept thinking about work.,focused,restless,0.803,15,2,1,evening,forest,4.0,happy_face,conflicted,high_conf_wrong
+995,hard to focus,focused,overwhelmed,0.802,3,3,1,afternoon,rain,3.5,tired_face,clear,high_conf_wrong
+783,a little lighter,neutral,calm,0.8,3,5,4,evening,mountain,6.0,tense_face,vague,high_conf_wrong
+722,tired but okay,focused,calm,0.797,3,5,1,morning,rain,8.0,happy_face,conflicted,high_conf_wrong
+800,"I guess felt lighter, not fully though.",restless,focused,0.796,7,3,1,afternoon,forest,5.0,calm_face,vague,high_conf_wrong
+727,could focus for a while,restless,calm,0.792,5,3,1,morning,rain,4.0,calm_face,clear,high_conf_wrong
+698,still anxious a bit,restless,neutral,0.789,4,5,5,morning,ocean,6.0,neutral_face,clear,high_conf_wrong
+660,got distracted again,mixed,overwhelmed,0.787,3,2,4,afternoon,mountain,6.0,tired_face,vague,high_conf_wrong
+733,mind was all over the place,neutral,mixed,0.786,6,5,3,evening,cafe,6.0,none,clear,high_conf_wrong
+587,Honestly got distracted again. ...,calm,overwhelmed,0.786,5,4,5,morning,ocean,5.0,tense_face,conflicted,high_conf_wrong
+728,For some reason could focus for a while.,neutral,overwhelmed,0.785,8,2,2,night,forest,4.0,calm_face,clear,high_conf_wrong
+778,okay session,mixed,focused,0.783,2,2,2,afternoon,mountain,6.0,none,conflicted,high_conf_wrong
+1019,ended up not very different. forest sounds worked for a bit.,neutral,calm,0.779,11,4,2,afternoon,mountain,7.0,tense_face,vague,high_conf_wrong
+567,Honestly could focus for a while.,overwhelmed,neutral,0.779,6,4,4,night,rain,5.0,calm_face,conflicted,high_conf_wrong
+711,breathing slowed down,calm,restless,0.776,3,3,2,afternoon,mountain,8.0,happy_face,clear,high_conf_wrong
+912,"i noticed i was more tired than i expected, but forest sounds worked for a bit.",overwhelmed,calm,0.776,16,5,4,night,forest,8.5,,conflicted,high_conf_wrong
+803,for a while i was a lot quieter inside. cafe ambience weirdly helped.,calm,neutral,0.773,13,5,2,morning,ocean,8.0,,clear,high_conf_wrong
+830,i guess kinda calm now.,focused,neutral,0.772,5,1,5,afternoon,mountain,4.0,tense_face,vague,high_conf_wrong
+483,honestly helped me plan my day.,restless,calm,0.771,6,4,3,afternoon,forest,7.0,tense_face,clear,high_conf_wrong
+1035,"woke up feeling a lot quieter inside, but i was more tired than i thought.",calm,overwhelmed,0.769,15,4,5,evening,cafe,4.0,neutral_face,clear,high_conf_wrong
+676,i guess back to normal after.,mixed,neutral,0.765,6,1,4,morning,ocean,7.0,happy_face,clear,high_conf_wrong
+963,"today i was kind of jumpy, but it took time to click.",restless,neutral,0.765,12,2,4,night,ocean,3.5,happy_face,vague,high_conf_wrong
+561,still anxious a bit,neutral,restless,0.765,4,5,5,morning,ocean,6.0,neutral_face,conflicted,high_conf_wrong
+985,a little lighter,calm,restless,0.763,3,4,3,afternoon,ocean,8.5,happy_face,vague,high_conf_wrong
+832,By the end felt better after a bit.,calm,restless,0.762,8,2,1,night,rain,7.0,,vague,high_conf_wrong
+546,By the end breathing slowed down.,overwhelmed,calm,0.762,6,5,3,morning,rain,4.0,happy_face,clear,high_conf_wrong
+766,ended up half relaxed half distracted. the rain helped a little.,mixed,restless,0.761,11,5,5,morning,ocean,5.0,tense_face,vague,high_conf_wrong
+853,still heavy,mixed,focused,0.759,2,5,3,night,cafe,7.0,happy_face,conflicted,high_conf_wrong
+812,at first okay session.,mixed,calm,0.757,4,2,1,night,forest,6.0,neutral_face,conflicted,high_conf_wrong
+784,For some reason back to normal after.,restless,mixed,0.757,7,1,4,evening,cafe,4.0,happy_face,conflicted,high_conf_wrong
+538,"honestly felt lighter, not fully though. tehn it shifted felt better after a bit.",overwhelmed,calm,0.757,14,5,1,afternoon,cafe,7.0,happy_face,vague,high_conf_wrong
+508,At first felt good for a moment.,restless,calm,0.755,7,5,4,afternoon,cafe,5.0,,conflicted,high_conf_wrong
+58,"The forest sounds were nice, but I still feel unsettled and fidgety.",restless,mixed,0.753,12,3,3,early_morning,forest,6.0,tired_face,clear,high_conf_wrong
+634,For some reason kept thinking about work.,restless,neutral,0.752,7,2,4,afternoon,forest,4.0,none,conflicted,high_conf_wrong
+485,I guess mind was all over the place.,neutral,focused,0.752,8,3,1,night,mountain,4.0,tired_face,vague,high_conf_wrong
+528,honestly not much change,overwhelmed,calm,0.75,4,4,3,morning,forest,6.0,none,clear,high_conf_wrong
+992,actually helped,overwhelmed,focused,0.749,2,5,5,morning,cafe,6.0,calm_face,conflicted,high_conf_wrong
+496,felt good for a moment,calm,neutral,0.747,5,1,2,night,rain,7.0,tired_face,clear,high_conf_wrong
+837,i noticed i was in between. i was more tired than i thought.,mixed,calm,0.747,13,4,2,morning,rain,7.0,calm_face,conflicted,high_conf_wrong
+743,helped me plan my day,overwhelmed,focused,0.746,5,1,4,evening,mountain,6.0,calm_face,vague,high_conf_wrong
+572,at first honestly not much change.,overwhelmed,mixed,0.742,6,4,3,evening,ocean,5.0,tense_face,vague,high_conf_wrong
+805,could focus for a while,calm,overwhelmed,0.74,5,3,5,afternoon,mountain,6.0,happy_face,conflicted,high_conf_wrong
+833,tired but okay ...,overwhelmed,calm,0.739,4,2,2,evening,rain,8.0,neutral_face,vague,high_conf_wrong
+848,kinda calm,restless,focused,0.738,2,5,3,afternoon,forest,6.0,happy_face,clear,high_conf_wrong
+840,honestly not much change,overwhelmed,mixed,0.736,4,5,1,night,rain,4.0,neutral_face,vague,high_conf_wrong
+792,honestly breathing slowed down.,neutral,restless,0.731,4,3,5,afternoon,ocean,6.0,neutral_face,clear,high_conf_wrong
+747,felt better,calm,mixed,0.728,2,4,5,night,cafe,4.0,none,vague,high_conf_wrong
+1034,"kind of felt not very different, but tehn my mind wandered again.",neutral,overwhelmed,0.726,12,3,1,afternoon,cafe,4.0,happy_face,clear,high_conf_wrong
+799,kept thinking about work ...,neutral,restless,0.724,5,3,4,afternoon,ocean,4.0,tired_face,vague,high_conf_wrong
+252,Strangely teh tension eased a bit and I tried to notice it.,calm,neutral,0.719,12,4,1,evening,mountain,6.0,happy_face,clear,high_conf_wrong
+491,At first felt good for a moment.,mixed,calm,0.718,7,1,3,evening,ocean,8.0,tense_face,conflicted,high_conf_wrong
+728,somehow i felt more organized mentally. cafe ambience weirdly helped. not sure why but it shifted.,focused,overwhelmed,0.718,16,2,5,evening,forest,7.0,neutral_face,vague,high_conf_wrong
+643,at first helped me plan my day.,overwhelmed,calm,0.717,7,1,3,evening,forest,6.0,tense_face,vague,high_conf_wrong
+775,back to normal after ...,overwhelmed,mixed,0.717,5,4,3,evening,cafe,5.0,none,conflicted,high_conf_wrong
+389,After a few minutes I felt mentally drained but it didn't last long.,overwhelmed,neutral,0.716,13,2,2,afternoon,cafe,5.0,calm_face,conflicted,high_conf_wrong
+575,At first honestly not much change.,restless,mixed,0.715,6,5,2,night,cafe,6.0,,conflicted,high_conf_wrong
+738,at first felt good for a moment.,calm,mixed,0.715,7,1,4,evening,mountain,4.0,tired_face,vague,high_conf_wrong
+870,still off ...,focused,calm,0.713,3,1,5,morning,ocean,4.0,neutral_face,conflicted,high_conf_wrong
+636,during the session helped me plan my day. after some time mind was all over the place.,overwhelmed,neutral,0.711,17,1,1,morning,ocean,7.0,neutral_face,conflicted,high_conf_wrong
+692,At first felt good for a moment.,calm,restless,0.71,7,2,2,morning,forest,5.0,none,clear,high_conf_wrong
+717,"during the session felt heavy. after some time some peace, some noise in head.",mixed,overwhelmed,0.709,14,1,1,morning,rain,5.0,tired_face,vague,high_conf_wrong
+667,Honestly still anxious a bit. ...,focused,neutral,0.708,6,4,3,night,ocean,8.0,happy_face,conflicted,high_conf_wrong
+551,I guess mind was all over the place.,overwhelmed,neutral,0.708,8,2,3,morning,mountain,4.0,none,conflicted,high_conf_wrong
+564,kinda calm now,overwhelmed,focused,0.706,3,4,3,afternoon,rain,5.0,,vague,high_conf_wrong
+948,felt better ...,mixed,calm,0.705,3,5,3,night,mountain,6.0,neutral_face,vague,high_conf_wrong
+1032,bit restless,calm,restless,0.7,2,3,1,morning,cafe,4.0,calm_face,clear,high_conf_wrong
+622,"At first felt lighter, not fully though.",focused,neutral,0.699,7,3,2,afternoon,cafe,8.0,neutral_face,vague,high_conf_wrong
+1060,"kind of felt less wound up, but i stayed with it anyway.",calm,neutral,0.699,12,2,2,morning,mountain,4.0,,conflicted,high_conf_wrong
+67,"The cafe session helped a little, though I still feel pulled in too many directions.",restless,focused,0.694,15,5,4,morning,cafe,5.0,tense_face,clear,high_conf_wrong
+612,I guess that helped a little.,calm,restless,0.692,6,5,5,morning,rain,7.0,tired_face,conflicted,high_conf_wrong
+798,tired but okay,mixed,focused,0.69,3,4,1,night,ocean,6.0,calm_face,conflicted,high_conf_wrong
+816,felt better after a bit,calm,restless,0.689,5,3,5,night,forest,6.0,happy_face,vague,high_conf_wrong
+736,it was fine,focused,calm,0.688,3,2,5,morning,forest,4.0,happy_face,vague,high_conf_wrong
+818,kinda calm now,mixed,overwhelmed,0.688,3,4,2,night,rain,6.0,neutral_face,vague,high_conf_wrong
+525,At first that helped a little.,calm,restless,0.683,6,1,3,night,ocean,6.0,neutral_face,conflicted,high_conf_wrong
+956,"for a while i was actually able to focus, but forest sounds worked for a bit. ...",focused,overwhelmed,0.68,17,3,1,afternoon,ocean,7.0,tense_face,vague,high_conf_wrong
+750,kinda calm now,restless,overwhelmed,0.678,3,1,3,evening,ocean,7.0,tired_face,clear,high_conf_wrong
+665,kept thinking about work,restless,neutral,0.675,4,3,5,evening,ocean,7.0,calm_face,vague,high_conf_wrong
+434,Strangely things felt ordinary for a moment.,neutral,calm,0.674,7,4,4,evening,rain,6.0,happy_face,clear,high_conf_wrong
+602,breathing slowed down,restless,calm,0.672,3,5,4,afternoon,mountain,6.0,none,conflicted,high_conf_wrong
+530,it was fine,calm,restless,0.671,3,2,4,afternoon,ocean,7.0,none,clear,high_conf_wrong
+580,At first it was fine. ...,calm,overwhelmed,0.67,6,3,1,morning,rain,5.0,tired_face,clear,high_conf_wrong
+764,At first breathing slowed down. ...,overwhelmed,mixed,0.669,6,2,1,afternoon,mountain,4.0,tired_face,conflicted,high_conf_wrong
+600,during the session helped me plan my day. later it changed felt good for a moment.,restless,focused,0.668,16,1,2,evening,forest,4.0,happy_face,clear,high_conf_wrong
+793,could focus for a while,focused,calm,0.667,5,1,5,morning,rain,5.0,calm_face,vague,high_conf_wrong
+1078,not much change,mixed,restless,0.665,3,4,5,evening,cafe,6.0,calm_face,vague,high_conf_wrong
+610,Honestly still anxious a bit. After some time kinda calm now.,focused,restless,0.663,11,3,3,morning,mountain,6.0,tired_face,vague,high_conf_wrong
+798,got distracted again,focused,overwhelmed,0.662,3,3,4,night,forest,7.0,,clear,high_conf_wrong
+989,honestly i felt steady but nothing major. i had to restart once. still not fully there though.,neutral,mixed,0.662,17,3,4,afternoon,cafe,5.0,neutral_face,vague,high_conf_wrong
+554,still anxious a bit,calm,mixed,0.662,4,1,1,morning,forest,4.0,calm_face,conflicted,high_conf_wrong
+678,Honestly felt good for a moment. Later it changed mind was all over the place.,calm,restless,0.661,15,5,4,afternoon,ocean,8.0,tense_face,vague,high_conf_wrong
+585,i guess back to normal after.,neutral,mixed,0.66,6,5,4,night,forest,5.0,happy_face,conflicted,high_conf_wrong
+615,okay session,restless,mixed,0.66,2,5,3,morning,cafe,4.0,calm_face,vague,high_conf_wrong
+801,i guess mind was all over the place.,focused,neutral,0.658,8,2,1,evening,ocean,7.0,tense_face,vague,high_conf_wrong
+966,felt better,overwhelmed,calm,0.653,2,3,4,afternoon,cafe,7.0,happy_face,conflicted,high_conf_wrong
+568,I guess it was fine.,focused,neutral,0.649,5,2,3,afternoon,rain,7.0,tense_face,clear,high_conf_wrong
+623,During teh session could focus for a while. Later it changed still anxious a bit.,overwhelmed,focused,0.643,15,5,1,afternoon,cafe,8.0,tired_face,clear,high_conf_wrong
+713,I guess it was fine.,mixed,focused,0.643,5,5,3,morning,mountain,5.0,tense_face,conflicted,high_conf_wrong
+871,somehow i felt mostly teh same. i had to restart once.,neutral,restless,0.642,11,4,1,evening,forest,8.5,calm_face,clear,high_conf_wrong
+759,"some peace, some noise in head",calm,neutral,0.642,6,4,4,night,forest,6.0,neutral_face,conflicted,high_conf_wrong
+797,helped me plan my day,focused,mixed,0.641,5,1,5,morning,ocean,8.0,happy_face,vague,high_conf_wrong
+875,a little lighter,mixed,calm,0.64,3,1,5,night,forest,3.5,tired_face,conflicted,high_conf_wrong
+910,hard to focus,overwhelmed,focused,0.639,3,3,3,afternoon,cafe,3.5,tense_face,clear,high_conf_wrong
+151,Honestly things felt ordinary even if only briefly.,neutral,focused,0.638,8,3,4,afternoon,rain,7.0,happy_face,vague,high_conf_wrong
+938,tired but okay,focused,mixed,0.636,3,4,5,afternoon,mountain,6.0,calm_face,clear,high_conf_wrong
+671,For some reason felt good for a moment.,overwhelmed,neutral,0.634,8,1,4,afternoon,forest,6.0,neutral_face,conflicted,high_conf_wrong
+776,not sure what changed ...,overwhelmed,mixed,0.632,5,4,4,evening,ocean,6.0,calm_face,vague,high_conf_wrong
+709,I guess still anxious a bit.,restless,neutral,0.63,6,3,5,evening,ocean,8.0,tense_face,conflicted,high_conf_wrong
+803,Honestly not sure what changed. Then it shifted mind was all over teh place.,calm,restless,0.629,14,1,5,evening,cafe,5.0,calm_face,clear,high_conf_wrong
+584,I guess got distracted again.,restless,neutral,0.629,5,2,2,night,cafe,7.0,,clear,high_conf_wrong
+879,today i was not very different. ocean audio was nice. ...,neutral,overwhelmed,0.628,11,3,1,morning,rain,4.0,happy_face,vague,high_conf_wrong
+526,at first okay session. tehn it shifted still anxious a bit. ...,neutral,overwhelmed,0.626,12,3,4,afternoon,ocean,7.0,neutral_face,conflicted,high_conf_wrong
+247,"After a few minutes some moments felt peaceful, others not and I wasn't expecting that.",mixed,neutral,0.626,15,5,4,evening,ocean,7.0,calm_face,clear,high_conf_wrong
+520,still a bit off tbh,focused,restless,0.625,5,2,5,night,mountain,8.0,tired_face,vague,high_conf_wrong
+751,more clear today,mixed,calm,0.624,3,3,3,afternoon,forest,8.0,tired_face,vague,high_conf_wrong
+936,not gonna lie i felt restless even after. i was more tired than i thought.,restless,calm,0.624,15,2,4,night,rain,3.5,happy_face,clear,high_conf_wrong
+596,mind was all over the place,mixed,restless,0.623,6,2,2,evening,ocean,6.0,none,clear,high_conf_wrong
+582,"At first felt heavy. Later it changed some peace, some noise in head.",calm,mixed,0.623,13,3,3,morning,rain,8.0,none,conflicted,high_conf_wrong
+629,At first felt heavy.,neutral,restless,0.622,4,1,2,afternoon,forest,7.0,happy_face,clear,high_conf_wrong
+522,still a bit off tbh,mixed,focused,0.62,5,2,3,morning,mountain,4.0,tired_face,vague,high_conf_wrong
+991,"lowkey felt pretty overloaded, but i was more tired than i thought.",overwhelmed,calm,0.618,12,1,2,night,ocean,3.5,none,conflicted,high_conf_wrong
+603,Honestly breathing slowed down. ...,restless,focused,0.617,5,4,4,morning,forest,5.0,none,conflicted,high_conf_wrong
+770,felt better after a bit,mixed,overwhelmed,0.615,5,3,5,afternoon,mountain,5.0,neutral_face,conflicted,high_conf_wrong
+651,At first that helped a little.,restless,calm,0.614,6,2,1,evening,ocean,6.0,,vague,high_conf_wrong
+719,During teh session it was fine. Then it shifted helped me plan my day.,neutral,focused,0.611,14,4,2,night,cafe,7.0,neutral_face,vague,high_conf_wrong
+513,honestly back to normal after.,restless,mixed,0.61,5,4,3,night,mountain,4.0,tired_face,clear,high_conf_wrong
+537,Honestly that helped a little.,restless,calm,0.608,5,2,3,afternoon,rain,4.0,calm_face,clear,high_conf_wrong
+673,it was fine,restless,focused,0.607,3,4,2,night,rain,5.0,tense_face,vague,high_conf_wrong
+1020,"kind of felt unable to come down from the day, but i had to restart once.",overwhelmed,restless,0.604,16,3,2,morning,forest,8.5,neutral_face,vague,high_conf_wrong
+905,"somehow i felt drained and behind, but it took time to click.",overwhelmed,neutral,0.598,12,1,2,night,mountain,5.0,happy_face,conflicted,low_conf_wrong
+735,a little lighter,restless,calm,0.598,3,4,3,afternoon,ocean,5.0,neutral_face,conflicted,low_conf_wrong
+708,For some reason could focus for a while.,overwhelmed,neutral,0.597,8,2,2,morning,forest,6.0,neutral_face,clear,low_conf_wrong
+769,During the session okay session. After some time it was fine.,calm,neutral,0.597,11,4,1,afternoon,cafe,7.0,happy_face,clear,low_conf_wrong
+937,started off in between. mountain visuals made it easier to pause. not sure why but it shifted.,mixed,focused,0.597,17,5,5,morning,cafe,8.0,,vague,low_conf_wrong
+681,mind was all over the place ...,overwhelmed,calm,0.592,7,4,2,afternoon,forest,8.0,none,clear,low_conf_wrong
+697,"By the end felt lighter, not fully though.",calm,neutral,0.59,8,2,1,night,rain,5.0,,vague,low_conf_wrong
+691,felt good for a moment,focused,neutral,0.59,5,4,2,morning,ocean,8.0,tired_face,vague,low_conf_wrong
+734,started off kind of jumpy. my breathing slowed for a moment.,restless,calm,0.589,11,2,3,night,rain,8.5,none,clear,low_conf_wrong
+1040,ended up restless even after. ocean audio was nice. tehn it faded again.,restless,neutral,0.587,13,5,2,evening,rain,5.0,happy_face,vague,low_conf_wrong
+762,could focus for a while,overwhelmed,calm,0.587,5,1,2,evening,rain,8.0,neutral_face,conflicted,low_conf_wrong
+725,not gonna lie i felt not very different. my breathing slowed for a moment.,neutral,calm,0.587,14,1,2,afternoon,forest,5.0,tense_face,vague,low_conf_wrong
+527,"some peace, some noise in head",mixed,neutral,0.587,6,1,1,afternoon,mountain,4.0,calm_face,vague,low_conf_wrong
+682,i guess kinda calm now. ...,mixed,focused,0.584,6,4,3,morning,ocean,5.0,calm_face,vague,low_conf_wrong
+504,"Honestly felt lighter, not fully though.",calm,mixed,0.584,6,2,5,evening,cafe,6.0,neutral_face,vague,low_conf_wrong
+1068,felt better,mixed,overwhelmed,0.584,2,2,5,evening,ocean,7.0,,conflicted,low_conf_wrong
+319,for some reason things felt ordinary for a moment.,neutral,overwhelmed,0.584,9,3,5,afternoon,forest,7.0,,clear,low_conf_wrong
+765,Honestly helped me plan my day. Later it changed breathing slowed down.,restless,focused,0.583,12,1,5,night,mountain,6.0,happy_face,vague,low_conf_wrong
+901,hard to focus,neutral,restless,0.583,3,2,3,night,cafe,6.0,happy_face,conflicted,low_conf_wrong
+884,tired but okay ...,mixed,focused,0.58,4,5,5,night,cafe,6.0,calm_face,vague,low_conf_wrong
+562,not sure what changed,focused,overwhelmed,0.58,4,1,1,morning,mountain,5.0,tired_face,vague,low_conf_wrong
+1006,not gonna lie i felt kind of blank. i kept thinking about emails.,neutral,restless,0.579,13,1,3,night,forest,5.0,happy_face,conflicted,low_conf_wrong
+732,okay session,restless,mixed,0.578,2,3,3,night,cafe,8.0,calm_face,conflicted,low_conf_wrong
+807,for some reason honestly not much change.,calm,restless,0.577,7,3,5,night,mountain,7.0,calm_face,conflicted,low_conf_wrong
+965,okay session,calm,focused,0.577,2,4,3,afternoon,ocean,5.0,tired_face,vague,low_conf_wrong
+857,still heavy,focused,calm,0.576,2,2,1,afternoon,ocean,6.0,happy_face,conflicted,low_conf_wrong
+836,"lowkey felt still mentally busy, but mountain visuals made it easier to pause. ...",restless,overwhelmed,0.575,14,4,3,afternoon,mountain,3.5,,conflicted,low_conf_wrong
+829,honestly felt heavy. then it shifted kinda calm now.,mixed,overwhelmed,0.573,9,4,2,afternoon,mountain,6.0,neutral_face,conflicted,low_conf_wrong
+815,For some reason honestly not much change.,focused,restless,0.572,7,4,3,afternoon,cafe,4.0,tense_face,clear,low_conf_wrong
+839,hard to focus,overwhelmed,restless,0.571,3,5,4,night,ocean,6.0,none,conflicted,low_conf_wrong
+675,Honestly kinda calm now.,neutral,focused,0.57,4,4,4,night,mountain,7.0,,conflicted,low_conf_wrong
+945,mind racing,mixed,focused,0.568,2,3,4,afternoon,ocean,4.0,,clear,low_conf_wrong
+372,Gradually my thoughts became clearer for a moment.,focused,restless,0.566,8,3,1,afternoon,rain,6.0,happy_face,clear,low_conf_wrong
+565,at first still a bit off tbh. later it changed back to normal after.,overwhelmed,mixed,0.566,14,3,5,night,mountain,5.0,happy_face,clear,low_conf_wrong
+149,Strangely my thoughts became clearer which surprised me.,focused,restless,0.565,8,5,4,afternoon,ocean,7.0,tired_face,vague,low_conf_wrong
+543,mind was all over the place,mixed,calm,0.565,6,4,2,morning,ocean,5.0,neutral_face,conflicted,low_conf_wrong
+724,At first honestly not much change.,restless,mixed,0.562,6,1,1,night,rain,4.0,happy_face,vague,low_conf_wrong
+512,kept thinking about work,calm,neutral,0.56,4,5,1,night,cafe,5.0,calm_face,conflicted,low_conf_wrong
+1050,actually helped ...,focused,overwhelmed,0.56,3,5,5,afternoon,ocean,8.0,neutral_face,vague,low_conf_wrong
+679,still a bit off tbh,restless,focused,0.56,5,2,5,morning,rain,7.0,neutral_face,vague,low_conf_wrong
+685,At first okay session. Later it changed kept thinking about work.,calm,focused,0.558,11,2,2,morning,mountain,4.0,neutral_face,conflicted,low_conf_wrong
+814,helped me plan my day,mixed,focused,0.558,5,3,3,morning,mountain,8.0,tired_face,vague,low_conf_wrong
+773,At first felt heavy.,restless,overwhelmed,0.558,4,3,4,afternoon,forest,7.0,happy_face,clear,low_conf_wrong
+802,i guess mind was all over teh place.,focused,restless,0.557,8,4,1,night,forest,6.0,neutral_face,vague,low_conf_wrong
+616,honestly helped me plan my day.,calm,restless,0.556,6,3,5,afternoon,rain,8.0,happy_face,conflicted,low_conf_wrong
+493,during the session got distracted again. later it changed mind was all over the place.,restless,calm,0.556,15,5,4,evening,mountain,5.0,calm_face,clear,low_conf_wrong
+774,not gonna lie i felt pretty overloaded. cafe ambience weirdly helped. not sure why but it shifted.,overwhelmed,calm,0.555,17,5,5,afternoon,ocean,5.0,calm_face,conflicted,low_conf_wrong
+559,During the session mind was all over the place. Later it changed felt better after a bit.,calm,neutral,0.554,17,2,5,afternoon,mountain,8.0,neutral_face,conflicted,low_conf_wrong
+821,that helped a little,calm,overwhelmed,0.554,4,4,2,night,ocean,8.0,neutral_face,conflicted,low_conf_wrong
+531,For some reason mind was all over the place.,restless,calm,0.552,9,1,1,morning,mountain,7.0,neutral_face,vague,low_conf_wrong
+657,back to normal after,restless,calm,0.551,4,2,2,morning,ocean,6.0,calm_face,conflicted,low_conf_wrong
+820,somehow i felt surprisingly okay. i kept thinking about emails.,calm,neutral,0.545,10,5,4,evening,forest,8.5,calm_face,clear,low_conf_wrong
+638,For some reason breathing slowed down.,neutral,calm,0.543,6,5,4,evening,ocean,5.0,calm_face,conflicted,low_conf_wrong
+652,Honestly honestly not much change.,restless,focused,0.542,5,2,1,morning,mountain,8.0,calm_face,vague,low_conf_wrong
+571,at first back to normal after. after some time that helped a little.,mixed,neutral,0.541,13,5,1,night,cafe,7.0,neutral_face,clear,low_conf_wrong
+820,"felt lighter, not fully though",neutral,focused,0.54,5,2,5,afternoon,ocean,5.0,tense_face,vague,low_conf_wrong
+947,"for a while i was less tense, but the rain helped a little.",calm,neutral,0.54,13,3,4,evening,cafe,3.5,tired_face,conflicted,low_conf_wrong
+756,by the end felt good for a moment.,overwhelmed,mixed,0.539,8,5,3,morning,mountain,7.0,tense_face,clear,low_conf_wrong
+996,mixed honestly,mixed,restless,0.538,2,5,4,morning,rain,3.5,neutral_face,conflicted,low_conf_wrong
+742,kinda calm now,focused,mixed,0.535,3,5,2,night,rain,8.0,neutral_face,clear,low_conf_wrong
+831,"during the session felt lighter, not fully though. after some time that helped a little.",calm,mixed,0.533,15,5,1,afternoon,mountain,4.0,,vague,low_conf_wrong
+979,okay session,mixed,calm,0.531,2,5,4,evening,rain,8.5,tense_face,conflicted,low_conf_wrong
+592,By the end breathing slowed down.,calm,overwhelmed,0.53,6,2,3,afternoon,forest,5.0,tired_face,clear,low_conf_wrong
+540,okay session,focused,mixed,0.53,2,2,1,morning,mountain,6.0,neutral_face,vague,low_conf_wrong
+110,"I came in distracted, but I left the cafe session with a sharper mind.",focused,mixed,0.53,14,2,3,evening,cafe,7.0,happy_face,vague,low_conf_wrong
+690,For some reason okay session.,calm,neutral,0.527,5,1,3,morning,mountain,5.0,calm_face,conflicted,low_conf_wrong
+591,I guess could focus for a while.,restless,neutral,0.525,7,1,2,afternoon,mountain,7.0,calm_face,clear,low_conf_wrong
+630,still a bit off tbh ...,neutral,mixed,0.525,6,2,2,afternoon,rain,6.0,tired_face,conflicted,low_conf_wrong
+609,by the end felt good for a moment.,focused,mixed,0.523,8,2,3,morning,ocean,7.0,,vague,low_conf_wrong
+1069,okay session,focused,mixed,0.522,2,3,3,night,cafe,8.0,happy_face,conflicted,low_conf_wrong
+791,For some reason honestly not much change.,restless,focused,0.52,7,4,3,evening,cafe,4.0,neutral_face,vague,low_conf_wrong
+595,I guess felt better after a bit.,neutral,restless,0.52,7,1,4,afternoon,rain,6.0,happy_face,conflicted,low_conf_wrong
+639,At first that helped a little.,restless,calm,0.52,6,4,2,night,mountain,5.0,happy_face,conflicted,low_conf_wrong
+801,not gonna lie i felt able to prioritize. sleep probably affected it.,focused,restless,0.519,12,3,2,afternoon,forest,3.5,tense_face,conflicted,low_conf_wrong
+941,somehow i felt okay overall. sleep probably affected it.,neutral,calm,0.519,9,5,3,morning,cafe,4.0,tense_face,clear,low_conf_wrong
+816,"lowkey felt less wound up, but forest sounds worked for a bit.",calm,neutral,0.518,12,3,2,evening,ocean,4.0,happy_face,conflicted,low_conf_wrong
+771,honestly i felt pretty even. i stayed with it anyway. after that i could continue.,neutral,calm,0.517,15,4,3,night,forest,7.0,tense_face,vague,low_conf_wrong
+577,it was fine,mixed,calm,0.517,3,1,4,evening,forest,4.0,tense_face,conflicted,low_conf_wrong
+763,At first could focus for a while. After some time breathing slowed down.,overwhelmed,calm,0.516,13,2,3,morning,mountain,5.0,none,vague,low_conf_wrong
+914,still heavy,mixed,focused,0.515,2,4,1,morning,ocean,8.0,tense_face,vague,low_conf_wrong
+781,not sure what changed,calm,restless,0.515,4,5,5,morning,ocean,7.0,,vague,low_conf_wrong
+780,"felt lighter, not fully though",restless,focused,0.513,5,1,3,evening,ocean,5.0,tired_face,clear,low_conf_wrong
+590,not sure what changed,mixed,restless,0.513,4,5,5,evening,mountain,6.0,tired_face,vague,low_conf_wrong
+666,By the end back to normal after.,mixed,neutral,0.512,7,2,4,evening,rain,7.0,neutral_face,conflicted,low_conf_wrong
+715,At first helped me plan my day.,restless,calm,0.512,7,3,2,morning,cafe,4.0,,clear,low_conf_wrong
+663,at first felt better after a bit.,restless,mixed,0.511,7,1,1,morning,forest,7.0,calm_face,clear,low_conf_wrong
+184,"after a few minutes some moments felt peaceful, others not before moving on.",mixed,neutral,0.511,13,2,4,afternoon,forest,6.0,tense_face,conflicted,low_conf_wrong
+869,not much change,calm,focused,0.509,3,1,4,morning,forest,4.0,neutral_face,vague,low_conf_wrong
+680,for some reason breathing slowed down.,neutral,calm,0.508,6,5,2,afternoon,forest,5.0,none,clear,low_conf_wrong
+689,At first helped me plan my day.,calm,overwhelmed,0.508,7,4,3,afternoon,rain,5.0,neutral_face,clear,low_conf_wrong
+723,okay session,overwhelmed,mixed,0.507,2,5,5,morning,ocean,4.0,,vague,low_conf_wrong
+1074,a little lighter,calm,restless,0.505,3,3,3,afternoon,mountain,5.0,tense_face,vague,low_conf_wrong
+926,felt better ...,restless,overwhelmed,0.505,3,1,4,afternoon,rain,5.0,tense_face,conflicted,low_conf_wrong
+31,"I wanted the ocean to calm me, but today my stress feels bigger than the session. I almost wanted to stop midway.",overwhelmed,restless,0.501,22,5,2,afternoon,ocean,6.0,none,conflicted,low_conf_wrong
+856,for a while i was mostly the same. this was better than yesterday.,neutral,calm,0.499,13,3,3,morning,rain,5.0,neutral_face,vague,low_conf_wrong
+649,For some reason kinda calm now.,calm,focused,0.498,6,3,1,afternoon,ocean,5.0,tense_face,conflicted,low_conf_wrong
+855,woke up feeling less tense. i had to restart once.,calm,restless,0.498,10,1,2,night,ocean,4.0,none,conflicted,low_conf_wrong
+514,felt good for a moment,neutral,calm,0.495,5,1,3,morning,forest,8.0,tired_face,clear,low_conf_wrong
+768,not much change,restless,mixed,0.493,3,3,5,night,forest,5.0,none,conflicted,low_conf_wrong
+710,Honestly kinda calm now. ...,restless,overwhelmed,0.492,5,3,4,morning,forest,5.0,happy_face,conflicted,low_conf_wrong
+98,"The ocean session helped a little, though I still feel pulled in too many directions. I still feel a low buzz in my body.",restless,mixed,0.492,24,5,2,afternoon,ocean,4.5,neutral_face,clear,low_conf_wrong
+306,By the end the session passed quietly so I sat with that feeling.,neutral,calm,0.491,13,1,3,morning,mountain,8.0,happy_face,clear,low_conf_wrong
+611,that helped a little,overwhelmed,calm,0.49,4,3,1,afternoon,rain,5.0,neutral_face,clear,low_conf_wrong
+552,For some reason kept thinking about work.,mixed,focused,0.489,7,1,5,afternoon,mountain,4.0,none,vague,low_conf_wrong
+790,it was fine,mixed,focused,0.489,3,5,2,afternoon,mountain,6.0,tired_face,vague,low_conf_wrong
+1015,tired but okay,overwhelmed,focused,0.488,3,2,5,morning,ocean,5.0,tired_face,conflicted,low_conf_wrong
+645,back to normal after,calm,restless,0.486,4,3,5,morning,rain,5.0,tense_face,vague,low_conf_wrong
+632,honestly not much change,mixed,overwhelmed,0.486,4,3,1,night,rain,5.0,,conflicted,low_conf_wrong
+637,still a bit off tbh,overwhelmed,focused,0.485,5,2,1,night,ocean,7.0,tense_face,conflicted,low_conf_wrong
+739,"honestly felt lighter, not fully though. after some time could focus for a while.",mixed,focused,0.485,14,1,2,evening,forest,7.0,neutral_face,clear,low_conf_wrong
+400,Gradually my attention improved even if only briefly.,focused,neutral,0.483,8,2,1,morning,forest,5.0,tense_face,conflicted,low_conf_wrong
+586,"felt lighter, not fully though",focused,neutral,0.482,5,5,4,morning,ocean,6.0,tired_face,conflicted,low_conf_wrong
+702,back to normal after,mixed,overwhelmed,0.482,4,4,4,evening,ocean,4.0,none,conflicted,low_conf_wrong
+796,woke up feeling split between calm and tension. then my mind wandered again.,mixed,calm,0.481,13,2,1,morning,forest,7.0,none,clear,low_conf_wrong
+753,it was fine,neutral,focused,0.481,3,1,3,evening,ocean,8.0,neutral_face,conflicted,low_conf_wrong
+661,"At first felt lighter, not fully though.",restless,neutral,0.481,7,1,5,morning,forest,5.0,none,clear,low_conf_wrong
+1041,still off,mixed,calm,0.479,2,4,5,evening,cafe,6.0,calm_face,vague,low_conf_wrong
+714,at first kept thinking about work.,overwhelmed,calm,0.478,6,5,1,night,ocean,6.0,,conflicted,low_conf_wrong
+749,for some reason still a bit off tbh.,calm,neutral,0.477,8,4,3,morning,cafe,8.0,calm_face,clear,low_conf_wrong
+576,that helped a little,neutral,calm,0.477,4,1,5,afternoon,cafe,7.0,happy_face,conflicted,low_conf_wrong
+817,"some peace, some noise in head",neutral,calm,0.476,6,3,3,morning,ocean,8.0,none,conflicted,low_conf_wrong
+581,"During the session still anxious a bit. Then it shifted some peace, some noise in head.",calm,mixed,0.474,16,1,5,night,forest,7.0,none,clear,low_conf_wrong
+776,today i was unable to settle. forest sounds worked for a bit. still not fully there though.,restless,neutral,0.473,17,1,3,night,forest,7.0,calm_face,conflicted,low_conf_wrong
+648,it was fine,restless,mixed,0.473,3,4,3,afternoon,ocean,5.0,tense_face,clear,low_conf_wrong
+120,after the mountain track i feel peaceful and less pulled in every direction.,calm,focused,0.472,13,3,3,evening,mountain,8.0,calm_face,clear,low_conf_wrong
+659,Honestly kinda calm now.,overwhelmed,restless,0.471,4,1,3,morning,ocean,7.0,tired_face,clear,low_conf_wrong
+533,By the end okay session.,neutral,overwhelmed,0.47,5,2,5,afternoon,rain,6.0,neutral_face,clear,low_conf_wrong
+553,I guess back to normal after.,overwhelmed,restless,0.469,6,2,4,morning,rain,4.0,neutral_face,clear,low_conf_wrong
+656,at first still anxious a bit. after some time breathing slowed down.,mixed,overwhelmed,0.469,12,3,1,evening,cafe,7.0,none,conflicted,low_conf_wrong
+779,"At first honestly not much change. After some time some peace, some noise in head.",focused,overwhelmed,0.467,15,2,5,afternoon,mountain,5.0,,clear,low_conf_wrong
+778,a little lighter,overwhelmed,calm,0.467,3,3,5,morning,ocean,8.5,tense_face,clear,low_conf_wrong
+785,not sure what changed ...,mixed,calm,0.467,5,3,4,morning,forest,7.0,tense_face,conflicted,low_conf_wrong
+618,kept thinking about work,restless,neutral,0.466,4,2,3,night,rain,4.0,calm_face,clear,low_conf_wrong
+523,at first still anxious a bit.,neutral,mixed,0.465,6,2,3,night,ocean,6.0,neutral_face,conflicted,low_conf_wrong
+774,"honestly some peace, some noise in head.",calm,focused,0.462,7,4,2,night,rain,7.0,calm_face,conflicted,low_conf_wrong
+928,"after the session i felt pretty overloaded, but ocean audio was nice.",overwhelmed,calm,0.461,12,1,2,afternoon,cafe,3.5,none,conflicted,low_conf_wrong
+550,okay session,neutral,overwhelmed,0.46,2,2,5,night,ocean,7.0,,conflicted,low_conf_wrong
+563,At first kept thinking about work.,neutral,mixed,0.459,6,5,5,afternoon,rain,7.0,neutral_face,clear,low_conf_wrong
+670,it was fine,focused,restless,0.458,3,4,3,night,ocean,4.0,tired_face,conflicted,low_conf_wrong
+647,By teh end not sure what changed.,restless,focused,0.456,7,3,4,morning,rain,6.0,tense_face,conflicted,low_conf_wrong
+922,more clear today,focused,mixed,0.456,3,2,5,afternoon,ocean,8.0,neutral_face,vague,low_conf_wrong
+589,"During the session felt good for a moment. Later it changed felt lighter, not fully though.",mixed,neutral,0.454,16,1,2,morning,forest,5.0,calm_face,vague,low_conf_wrong
+973,kind of felt itchy in my head. cafe ambience weirdly helped. still not fully there though.,restless,neutral,0.454,16,2,5,afternoon,forest,4.0,,conflicted,low_conf_wrong
+487,felt heavy,overwhelmed,mixed,0.454,2,1,2,night,cafe,5.0,neutral_face,clear,low_conf_wrong
+532,honestly not much change,calm,overwhelmed,0.454,4,4,4,morning,ocean,5.0,none,vague,low_conf_wrong
+826,it was fine,calm,focused,0.454,3,1,4,night,ocean,8.0,none,clear,low_conf_wrong
+684,at first it was fine.,mixed,overwhelmed,0.453,5,1,1,morning,cafe,7.0,neutral_face,vague,low_conf_wrong
+755,could focus for a while ...,neutral,calm,0.449,6,3,5,morning,ocean,8.0,tense_face,clear,low_conf_wrong
+677,okay session ...,neutral,mixed,0.449,3,2,5,evening,mountain,7.0,none,clear,low_conf_wrong
+874,lowkey felt kind of blank. i stayed with it anyway. that part surprised me.,neutral,restless,0.449,14,2,2,evening,mountain,8.5,tired_face,conflicted,low_conf_wrong
+1037,more clear today,calm,overwhelmed,0.448,3,4,5,evening,forest,3.5,happy_face,vague,low_conf_wrong
+87,"The forest session made me calmer, but part of me still feels uneasy There is relief, but also some lingering pressure",mixed,restless,0.446,21,4,4,night,forest,4.5,tense_face,clear,low_conf_wrong
+303,after a few minutes the session passed quietly but it didn't last long.,neutral,calm,0.445,13,5,3,evening,cafe,7.0,none,vague,low_conf_wrong
+741,By teh end felt heavy.,restless,focused,0.442,5,1,2,night,forest,5.0,happy_face,conflicted,low_conf_wrong
+1000,lowkey felt in between. then my mind wandered again.,mixed,overwhelmed,0.441,9,5,4,evening,rain,5.0,happy_face,clear,low_conf_wrong
+534,could focus for a while ...,calm,neutral,0.437,6,4,2,afternoon,forest,6.0,tense_face,conflicted,low_conf_wrong
+608,got distracted again,focused,overwhelmed,0.437,3,1,3,night,cafe,7.0,none,conflicted,low_conf_wrong
+687,"felt lighter, not fully though ...",calm,focused,0.435,6,1,5,morning,cafe,8.0,tired_face,conflicted,low_conf_wrong
+662,Honestly not sure what changed.,focused,restless,0.434,5,3,5,morning,rain,5.0,none,vague,low_conf_wrong
+783,I guess breathing slowed down.,neutral,calm,0.432,5,3,2,evening,mountain,8.0,neutral_face,conflicted,low_conf_wrong
+834,Honestly okay session. After some time still a bit off tbh.,restless,calm,0.429,11,5,5,night,ocean,5.0,,clear,low_conf_wrong
+706,During the session that helped a little. Later it changed still anxious a bit.,calm,neutral,0.429,14,1,5,evening,cafe,4.0,tired_face,conflicted,low_conf_wrong
+747,not sure what changed,restless,calm,0.428,4,4,5,night,forest,7.0,tense_face,clear,low_conf_wrong
+1025,honestly i felt steady but nothing major. i couldn't tell if it was helping at first.,neutral,mixed,0.422,16,1,3,afternoon,cafe,5.0,neutral_face,vague,low_conf_wrong
+925,not gonna lie i felt unable to stay with one thought. ocean audio was nice.,restless,neutral,0.421,15,2,3,morning,mountain,4.0,neutral_face,clear,low_conf_wrong
+507,kept thinking about work,calm,restless,0.42,4,5,3,evening,mountain,8.0,neutral_face,clear,low_conf_wrong
+1004,today i was steady but nothing major. the rain helped a little. that part surprised me.,neutral,restless,0.419,16,3,1,evening,forest,7.0,happy_face,vague,low_conf_wrong
+823,"i noticed i was pretty overloaded, but i couldn't tell if it was helping at first.",overwhelmed,mixed,0.419,16,2,5,night,rain,8.5,,conflicted,low_conf_wrong
+887,still heavy,calm,mixed,0.417,2,1,1,evening,rain,8.0,calm_face,vague,low_conf_wrong
+100,"The forest track helped a little, though something still feels off underneath.",mixed,restless,0.417,12,2,4,evening,forest,5.5,neutral_face,clear,low_conf_wrong
+583,"At first some peace, some noise in head. Later it changed some peace, some noise in head.",neutral,restless,0.417,17,3,1,evening,mountain,6.0,happy_face,conflicted,low_conf_wrong
+545,at first kept thinking about work. then it shifted felt good for a moment.,mixed,restless,0.416,14,5,5,night,rain,7.0,calm_face,vague,low_conf_wrong
+642,at first helped me plan my day. later it changed mind was all over the place. ...,neutral,restless,0.409,17,3,1,evening,ocean,5.0,neutral_face,conflicted,low_conf_wrong
+788,still anxious a bit,calm,restless,0.408,4,2,5,evening,forest,6.0,calm_face,clear,low_conf_wrong
+1011,for a while i was mostly the same. sleep probably affected it.,neutral,calm,0.407,12,2,5,night,ocean,4.0,tense_face,vague,low_conf_wrong
+529,mind was all over the place,calm,restless,0.407,6,3,1,morning,forest,8.0,tense_face,conflicted,low_conf_wrong
+104,After the rain track I feel peaceful and less pulled in every direction. I think I can start gently today.,calm,focused,0.406,20,2,3,early_morning,rain,8.0,neutral_face,conflicted,low_conf_wrong
+984,okay session,focused,mixed,0.406,2,5,5,night,cafe,3.5,tired_face,clear,low_conf_wrong
+842,after the session i felt more tired than i expected. i stayed with it anyway.,overwhelmed,calm,0.406,15,5,1,night,ocean,8.5,,vague,low_conf_wrong
+264,honestly my mind felt crowded though i'm not sure why.,overwhelmed,neutral,0.406,10,1,5,morning,mountain,4.0,,clear,low_conf_wrong
+694,During the session helped me plan my day. Then it shifted felt heavy.,calm,neutral,0.404,13,5,3,evening,mountain,8.0,calm_face,clear,low_conf_wrong
+669,honestly not much change,neutral,focused,0.404,4,2,2,afternoon,rain,8.0,tense_face,clear,low_conf_wrong
+498,kinda calm now,focused,overwhelmed,0.403,3,3,4,evening,ocean,4.0,happy_face,conflicted,low_conf_wrong
+539,"At first some peace, some noise in head. Later it changed okay session. ...",neutral,focused,0.399,14,1,3,afternoon,ocean,7.0,calm_face,vague,low_conf_wrong
+868,a little lighter,overwhelmed,restless,0.399,3,4,2,night,cafe,3.5,none,conflicted,low_conf_wrong
+791,kind of felt okay overall. my breathing slowed for a moment.,neutral,calm,0.398,11,5,5,morning,forest,8.0,none,conflicted,low_conf_wrong
+1053,hard to focus ...,restless,overwhelmed,0.396,4,3,4,evening,ocean,6.0,neutral_face,clear,low_conf_wrong
+1031,by the end i was restless even after. my breathing slowed for a moment. that part surprised me.,restless,calm,0.396,18,4,4,evening,mountain,6.0,neutral_face,clear,low_conf_wrong
+574,Honestly breathing slowed down. Later it changed felt good for a moment.,restless,neutral,0.39,12,3,4,night,forest,6.0,tense_face,vague,low_conf_wrong
+763,after the session i felt not very different. it took time to click. not sure why but it shifted.,neutral,mixed,0.39,19,3,2,afternoon,ocean,5.0,happy_face,conflicted,low_conf_wrong
+1044,not gonna lie i felt unable to settle. i had to restart once. ...,restless,focused,0.39,14,3,2,evening,cafe,7.0,tired_face,vague,low_conf_wrong
+726,"for a while i was surprisingly okay, but this was better than yesterday.",calm,neutral,0.381,13,3,5,afternoon,mountain,4.0,none,vague,low_conf_wrong
+169,strangely the session passed quietly but it didn't last long.,neutral,calm,0.377,10,4,3,morning,ocean,8.0,none,vague,low_conf_wrong
+548,still anxious a bit ...,neutral,mixed,0.377,5,4,2,night,ocean,5.0,none,clear,low_conf_wrong
+664,back to normal after,overwhelmed,restless,0.376,4,3,5,afternoon,forest,4.0,calm_face,conflicted,low_conf_wrong
+811,kept thinking about work,neutral,calm,0.375,4,4,1,morning,forest,6.0,calm_face,vague,low_conf_wrong
+83,"I started scattered, but the ocean session helped me lock in on what matters. My to-do list feels less chaotic.",focused,overwhelmed,0.374,20,2,3,afternoon,ocean,7.5,neutral_face,clear,low_conf_wrong
+573,Honestly felt better after a bit.,focused,restless,0.374,6,5,1,afternoon,rain,6.0,neutral_face,vague,low_conf_wrong
+354,At first my mind felt crowded which surprised me.,overwhelmed,calm,0.371,9,1,1,morning,forest,4.0,neutral_face,vague,low_conf_wrong
+112,After the rain track I feel peaceful and less pulled in every direction. The pace of my breathing changed.,calm,focused,0.37,19,1,4,morning,rain,6.5,calm_face,clear,low_conf_wrong
+511,honestly not much change,calm,mixed,0.365,4,4,2,morning,cafe,5.0,tired_face,conflicted,low_conf_wrong
+536,At first still a bit off tbh. ...,focused,restless,0.365,8,5,4,night,cafe,4.0,none,vague,low_conf_wrong
+494,At first felt heavy.,overwhelmed,restless,0.362,4,4,4,afternoon,ocean,7.0,,clear,low_conf_wrong
+725,During teh session mind was all over teh place. Then it shifted still a bit off tbh.,neutral,mixed,0.361,17,2,1,evening,ocean,7.0,tense_face,vague,low_conf_wrong
+812,"by the end i was in between, but then my mind wandered again.",mixed,calm,0.361,13,3,5,evening,ocean,8.5,tense_face,vague,low_conf_wrong
+627,For some reason kept thinking about work.,neutral,mixed,0.36,7,3,1,afternoon,ocean,4.0,happy_face,clear,low_conf_wrong
+754,at first that helped a little. after some time kept thinking about work.,neutral,restless,0.359,13,4,3,morning,ocean,6.0,calm_face,clear,low_conf_wrong
+799,kind of felt in between. i was more tired than i thought.,mixed,neutral,0.359,12,3,1,evening,ocean,4.0,neutral_face,conflicted,low_conf_wrong
+732,"i noticed i was drained and behind, but this was better than yesterday.",overwhelmed,calm,0.356,13,1,4,night,rain,5.0,neutral_face,conflicted,low_conf_wrong
+542,Honestly kinda calm now. Then it shifted not sure what changed.,overwhelmed,neutral,0.355,11,1,5,morning,ocean,8.0,none,conflicted,low_conf_wrong
+524,felt heavy,calm,focused,0.353,2,5,2,afternoon,forest,6.0,tense_face,vague,low_conf_wrong
+834,"ended up pretty even, but i couldn't tell if it was helping at first.",neutral,mixed,0.353,14,4,3,evening,forest,4.0,,conflicted,low_conf_wrong
+284,"At one point some moments felt peaceful, others not for a moment.",mixed,calm,0.352,12,2,5,evening,mountain,7.0,none,clear,low_conf_wrong
+959,started off drained and behind. i kept thinking about emails.,overwhelmed,focused,0.352,10,3,2,night,cafe,5.0,,clear,low_conf_wrong
+119,"The mountain session helped a little, though I still feel pulled in too many directions idk.",restless,neutral,0.351,16,5,3,afternoon,mountain,6.5,none,clear,low_conf_wrong
+277,Gradually things felt ordinary but it didn't last long.,neutral,mixed,0.35,9,3,4,morning,ocean,5.0,neutral_face,conflicted,low_conf_wrong
+972,not gonna lie i felt all over the place. the rain helped a little.,restless,neutral,0.349,14,2,5,night,mountain,8.5,,clear,low_conf_wrong
+889,honestly i felt like everything piled up. forest sounds worked for a bit.,overwhelmed,calm,0.349,13,5,4,night,mountain,6.0,tense_face,conflicted,low_conf_wrong
+210,by the end my mind felt crowded but it didn't last long.,overwhelmed,calm,0.348,12,1,5,evening,ocean,8.0,tired_face,clear,low_conf_wrong
+128,At one point teh session passed quietly even if only briefly.,neutral,calm,0.348,11,3,3,morning,mountain,8.0,tired_face,clear,low_conf_wrong
+452,strangely my mind felt crowded so i sat with that feeling. ...,overwhelmed,calm,0.347,12,2,2,afternoon,ocean,7.0,tired_face,conflicted,low_conf_wrong
+549,During the session helped me plan my day. Later it changed still anxious a bit.,mixed,restless,0.346,15,1,1,morning,cafe,4.0,neutral_face,clear,low_conf_wrong
+700,"Honestly that helped a little. After some time some peace, some noise in head. ...",overwhelmed,calm,0.345,15,3,4,night,rain,7.0,,vague,low_conf_wrong
+621,"honestly back to normal after. then it shifted some peace, some noise in head.",calm,focused,0.345,14,1,3,morning,mountain,4.0,none,vague,low_conf_wrong
+1049,today i was pretty overloaded. i stayed with it anyway.,overwhelmed,neutral,0.344,10,5,5,morning,cafe,6.0,neutral_face,conflicted,low_conf_wrong
+439,for some reason things felt ordinary so i sat with that feeling.,neutral,overwhelmed,0.344,12,5,5,morning,ocean,8.0,tired_face,clear,low_conf_wrong
+731,lowkey felt pretty grounded. i stayed with it anyway.,calm,neutral,0.343,9,4,2,night,mountain,5.0,happy_face,clear,low_conf_wrong
+748,"At first some peace, some noise in head.",mixed,restless,0.343,8,2,2,evening,forest,8.0,neutral_face,vague,low_conf_wrong
+32,"I wasn't expecting much, but the mountain session made me feel quiet inside. I think I can start gently today.",calm,focused,0.341,20,2,3,evening,mountain,8.0,calm_face,vague,low_conf_wrong
+1012,ended up locked in for a bit. ocean audio was nice. not sure why but it shifted.,focused,calm,0.341,17,1,3,afternoon,cafe,3.5,,vague,low_conf_wrong
+495,At first still anxious a bit. After some time honestly not much change.,neutral,mixed,0.34,13,1,1,afternoon,mountain,5.0,calm_face,clear,low_conf_wrong
+981,lowkey felt half relaxed half distracted. cafe ambience weirdly helped.,mixed,neutral,0.34,10,3,5,evening,ocean,4.0,neutral_face,clear,low_conf_wrong
+658,By teh end still anxious a bit.,focused,mixed,0.339,7,1,5,afternoon,cafe,5.0,tired_face,vague,low_conf_wrong
+790,"today i was itchy in my head, but i was more tired than i thought. ...",restless,overwhelmed,0.337,16,3,3,morning,cafe,8.0,calm_face,vague,low_conf_wrong
+760,honestly not much change,focused,overwhelmed,0.337,4,3,3,night,forest,8.0,tense_face,clear,low_conf_wrong
+734,at first that helped a little. later it changed felt better after a bit.,mixed,neutral,0.337,14,2,3,morning,forest,7.0,calm_face,vague,low_conf_wrong
+558,During the session got distracted again. After some time kept thinking about work.,mixed,restless,0.334,13,2,4,morning,ocean,5.0,calm_face,vague,low_conf_wrong
+707,I guess breathing slowed down.,mixed,restless,0.333,5,5,2,afternoon,forest,5.0,tense_face,conflicted,low_conf_wrong
+501,honestly got distracted again.,overwhelmed,calm,0.331,4,3,4,afternoon,ocean,4.0,calm_face,clear,low_conf_wrong
+970,"kind of felt locked in for a bit, but i couldn't tell if it was helping at first.",focused,restless,0.329,18,2,2,afternoon,cafe,7.0,happy_face,vague,low_conf_wrong
+588,"honestly okay session. tehn it shifted some peace, some noise in head.",focused,overwhelmed,0.327,12,1,4,evening,rain,7.0,calm_face,conflicted,low_conf_wrong
+620,I guess felt better after a bit.,focused,neutral,0.323,7,5,2,night,mountain,6.0,calm_face,vague,low_conf_wrong
+765,"after the session i felt clearer than earlier, but i kept thinking about emails.",focused,restless,0.323,14,5,3,evening,forest,8.0,none,clear,low_conf_wrong
+806,felt better ...,overwhelmed,mixed,0.322,3,1,1,evening,forest,8.5,neutral_face,clear,low_conf_wrong
+932,lowkey felt unable to stay with one thought. the rain helped a little. that part surprised me.,restless,neutral,0.32,17,1,2,evening,ocean,7.0,calm_face,clear,low_conf_wrong
+726,it was fine,restless,calm,0.319,3,3,5,morning,mountain,7.0,tired_face,clear,low_conf_wrong
+793,ended up all over the place. mountain visuals made it easier to pause. then it faded again.,restless,mixed,0.319,17,2,1,afternoon,forest,5.0,,conflicted,low_conf_wrong
+876,honestly i felt able to prioritize. the rain helped a little.,focused,neutral,0.317,11,4,1,afternoon,rain,6.0,none,clear,low_conf_wrong
+775,not gonna lie i felt itchy in my head. i was more tired than i thought.,restless,overwhelmed,0.316,16,1,4,afternoon,mountain,4.0,happy_face,vague,low_conf_wrong
+668,I guess could focus for a while.,neutral,overwhelmed,0.314,7,4,1,morning,rain,6.0,none,conflicted,low_conf_wrong
+705,back to normal after,calm,overwhelmed,0.313,4,4,3,morning,ocean,4.0,happy_face,vague,low_conf_wrong
+976,felt better,mixed,restless,0.309,2,5,5,afternoon,forest,8.0,tired_face,clear,low_conf_wrong
+560,by the end felt good for a moment.,mixed,restless,0.308,8,4,2,afternoon,forest,6.0,happy_face,vague,low_conf_wrong
+890,a little lighter,restless,neutral,0.308,3,5,3,night,ocean,8.5,neutral_face,clear,low_conf_wrong
+716,Honestly breathing slowed down.,restless,focused,0.307,4,5,1,evening,mountain,5.0,neutral_face,clear,low_conf_wrong
+899,"somehow i felt less tense, but i couldn't tell if it was helping at first.",calm,overwhelmed,0.306,15,2,4,morning,cafe,4.0,calm_face,vague,low_conf_wrong
+746,"for a while i was more tired than i expected, but then my mind wandered again.",overwhelmed,mixed,0.306,16,3,5,afternoon,ocean,8.0,calm_face,conflicted,low_conf_wrong
+521,I guess helped me plan my day.,focused,calm,0.305,7,4,4,afternoon,forest,8.0,,conflicted,low_conf_wrong
+605,for some reason kept thinking about work.,calm,neutral,0.302,7,5,1,evening,forest,7.0,tired_face,conflicted,low_conf_wrong
+745,By the end could focus for a while.,restless,focused,0.302,8,5,1,night,cafe,4.0,tense_face,vague,low_conf_wrong
+696,For some reason felt better after a bit.,restless,neutral,0.301,8,3,5,evening,forest,7.0,neutral_face,vague,low_conf_wrong
+674,honestly still anxious a bit. later it changed got distracted again.,mixed,restless,0.301,11,5,2,morning,rain,8.0,tense_face,vague,low_conf_wrong
+547,I guess felt heavy.,focused,neutral,0.3,4,4,2,afternoon,rain,5.0,happy_face,conflicted,low_conf_wrong
+954,by the end i was like everything piled up. i was more tired than i thought. then it faded again.,overwhelmed,neutral,0.298,20,2,4,afternoon,ocean,8.5,,conflicted,low_conf_wrong
+97,"The mountain session made me calmer, but part of me still feels uneasy. I feel better and not better at the same time.",mixed,restless,0.296,23,3,3,afternoon,mountain,6.0,neutral_face,clear,low_conf_wrong
+500,During the session got distracted again. Then it shifted kept thinking about work.,calm,mixed,0.295,13,4,4,night,ocean,4.0,neutral_face,vague,low_conf_wrong
+121,"After a few minutes some moments felt peaceful, others not so I sat with that feeling.",mixed,neutral,0.295,16,4,5,morning,forest,4.0,,clear,low_conf_wrong
+745,kind of felt less tense. i couldn't tell if it was helping at first. not sure why but it shifted.,calm,neutral,0.295,20,3,1,night,ocean,6.0,happy_face,vague,low_conf_wrong
+927,not gonna lie i felt less tense. cafe ambience weirdly helped.,calm,neutral,0.295,11,4,5,evening,rain,7.0,tired_face,vague,low_conf_wrong
+281,"For some reason some moments felt peaceful, others not though I'm not sure why.",mixed,neutral,0.295,14,4,4,evening,ocean,4.0,none,clear,low_conf_wrong
+594,At first kept thinking about work. Then it shifted got distracted again.,neutral,mixed,0.294,12,4,1,afternoon,mountain,5.0,calm_face,clear,low_conf_wrong
+275,Gradually my attention improved so I sat with that feeling. ...,focused,overwhelmed,0.293,11,4,5,evening,mountain,6.0,none,conflicted,low_conf_wrong
+836,At first still a bit off tbh.,neutral,restless,0.291,7,2,5,morning,ocean,6.0,calm_face,vague,low_conf_wrong
+808,during the session that helped a little. later it changed got distracted again.,mixed,calm,0.29,13,3,4,morning,mountain,5.0,tense_face,vague,low_conf_wrong
+518,"By the end some peace, some noise in head.",restless,calm,0.289,9,2,1,night,rain,7.0,,clear,low_conf_wrong
+822,still anxious a bit,calm,restless,0.288,4,1,3,morning,forest,5.0,happy_face,clear,low_conf_wrong
+873,ended up unable to settle. this was better than yesterday.,restless,overwhelmed,0.288,10,5,2,afternoon,ocean,8.0,tense_face,vague,low_conf_wrong
+867,by the end i was kind of jumpy. my breathing slowed for a moment. that part surprised me.,restless,neutral,0.287,18,2,3,night,rain,4.0,tired_face,conflicted,low_conf_wrong
+463,Honestly things felt ordinary before moving on.,neutral,focused,0.287,7,1,2,morning,cafe,6.0,calm_face,conflicted,low_conf_wrong
+299,Gradually my attention improved so I sat with that feeling. ...,focused,overwhelmed,0.287,11,4,4,morning,cafe,5.0,happy_face,clear,low_conf_wrong
+789,at first kept thinking about work. later it changed still a bit off tbh.,focused,restless,0.281,14,5,4,night,mountain,4.0,neutral_face,vague,low_conf_wrong
+624,at first breathing slowed down. ...,mixed,overwhelmed,0.278,6,3,5,evening,forest,6.0,calm_face,conflicted,low_conf_wrong
+255,At one point my thoughts were jumping around even if only briefly.,restless,neutral,0.278,12,1,2,morning,mountain,6.0,calm_face,clear,low_conf_wrong
+407,Honestly things felt ordinary which surprised me.,neutral,calm,0.276,7,5,1,night,mountain,7.0,calm_face,conflicted,low_conf_wrong
+740,"lowkey felt able to prioritize, but the rain helped a little.",focused,restless,0.275,11,2,4,night,forest,4.0,happy_face,vague,low_conf_wrong
+653,During the session kinda calm now. Then it shifted could focus for a while.,neutral,calm,0.274,14,5,1,morning,rain,4.0,neutral_face,vague,low_conf_wrong
+1058,woke up feeling in between. mountain visuals made it easier to pause.,mixed,calm,0.274,12,2,2,afternoon,forest,7.0,,conflicted,low_conf_wrong
+695,I guess helped me plan my day.,neutral,calm,0.265,7,3,4,evening,mountain,7.0,calm_face,conflicted,low_conf_wrong
+320,after a few minutes things felt ordinary before moving on.,neutral,restless,0.265,10,3,2,morning,ocean,6.0,none,clear,low_conf_wrong
+251,After a few minutes things felt ordinary even if only briefly.,neutral,restless,0.264,11,1,4,afternoon,forest,8.0,calm_face,conflicted,low_conf_wrong
+800,not gonna lie i felt unable to come down from the day. sleep probably affected it. not sure why but it shifted.,overwhelmed,calm,0.261,22,4,3,afternoon,mountain,7.0,none,clear,low_conf_wrong
+777,not gonna lie i felt restless even after. i was more tired than i thought. still not fully there though.,restless,mixed,0.256,20,5,5,afternoon,ocean,6.0,tired_face,vague,low_conf_wrong
+885,by the end i was less tense. ocean audio was nice.,calm,neutral,0.256,11,2,3,evening,ocean,7.0,neutral_face,conflicted,low_conf_wrong
+243,during the session my attention improved and i wasn't expecting that.,focused,calm,0.247,11,2,5,afternoon,cafe,4.0,tense_face,conflicted,low_conf_wrong
+566,I guess okay session.,neutral,restless,0.241,4,3,5,morning,rain,4.0,tired_face,clear,low_conf_wrong
+433,By the end my attention improved but it didn't last long.,focused,neutral,0.241,11,4,3,night,cafe,8.0,neutral_face,conflicted,low_conf_wrong
+305,At first my attention improved and I just observed it. ...,focused,overwhelmed,0.239,11,1,2,night,rain,4.0,neutral_face,clear,low_conf_wrong
+840,woke up feeling pretty grounded. then my mind wandered again.,calm,overwhelmed,0.226,10,2,2,evening,mountain,8.5,none,conflicted,low_conf_wrong
+933,not gonna lie i felt locked in for a bit. ocean audio was nice. after that i could continue.,focused,neutral,0.218,19,1,4,morning,cafe,8.0,happy_face,conflicted,low_conf_wrong
+175,Honestly my mind felt crowded before moving on.,overwhelmed,restless,0.213,8,3,1,night,mountain,5.0,happy_face,vague,low_conf_wrong
+858,after the session i felt in between. i couldn't tell if it was helping at first.,mixed,neutral,0.208,16,1,2,evening,ocean,6.0,happy_face,vague,low_conf_wrong
+486,kinda calm now,overwhelmed,mixed,0.201,3,4,4,night,rain,5.0,neutral_face,vague,low_conf_wrong
